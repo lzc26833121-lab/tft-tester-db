@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "db_version": 2,
+  "updated_at": "2026-12-16",
+  "verified_append_limit": 13312,
+  "verified_append_note": "power_menu v18.1 (+13312B) confirmed flashed on same model FZ Mix 2025, user confirmed 2026-12-16",
+  "gif": {
+    "author_signature": {
+      "frames": 21,
+      "total_cs": 168,
+      "comment_bytes": 35751
+    },
+    "custom_gif_rejected": true
+  },
+  "known_good": {
+    "dc51869e4226203d70a3208813df5056e4be0446ae10613c0de90496fffd5802": {
+      "name": "power_menu v18.1",
+      "note": "same-model (FZ Mix 2025) flash confirmed by user 2026-12-16",
+      "functional_risks": [
+        "作者未知，菜单代码未逐指令审计",
+        "长按呼出菜单取代原厂主页长按切视图",
+        "菜单打开时挂断变三步（功能退化，非刷入风险）"
+      ]
+    }
+  },
+  "functional_notes": {
+    "50aba2782c81cee0c6407dba98404f42b02e5cfa1660c2db40cf4ad8157c522b": [
+      "电压电流面板准确性与F2z 2401 DIS字段适配未验证"
+    ]
+  },
+  "history": [
+    {
+      "case": "v1 MD5未重算",
+      "result": "99% status=8被拒",
+      "step": 4
+    },
+    {
+      "case": "v5图标",
+      "result": "刷入成功",
+      "step": 0
+    },
+    {
+      "case": "v9 GIF一字节",
+      "result": "刷入成功",
+      "step": 6
+    },
+    {
+      "case": "Kamui v10-v14",
+      "result": "全部被拒",
+      "step": 6
+    },
+    {
+      "case": "power_menu v18.1 +13312B",
+      "result": "同款车刷入成功",
+      "step": 9
+    }
+  ],
+  "checksum": "907e55f5532df2bdd6a60bc5587b11818f0b5f3ace8fcf8acb9c4a6d53bb64f8"
+}

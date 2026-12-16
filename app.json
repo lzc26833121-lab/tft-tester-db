@@ -1,0 +1,7 @@
+{
+  "version_code": 2,
+  "version_name": "2.0",
+  "apk_url": "https://raw.githubusercontent.com/lzc26833121-lab/tft-tester-db/main/tft-tester-v2.apk",
+  "sha256": "9bbab35b0dc16e383fc559f29e54050c5cfc55d61ceff8c3dafe00fe08893541",
+  "notes": "数据库v2：分区上限实证13312B，刷入/功能双结论，联网更新数据库+APP自更新"
+}
