@@ -1,16 +1,27 @@
 {
   "schema": 1,
-  "db_version": 5,
+  "db_version": 7,
   "updated_at": "2026-12-17",
   "verified_append_limit": 13312,
   "verified_append_note": "power_menu v18.1 (+13312B) confirmed flashed on same model FZ Mix 2025, user confirmed 2026-12-16",
   "gif": {
+    "slot": {
+      "offset": "0x160E6C",
+      "width": 200,
+      "height": 100,
+      "size_bytes": 74078
+    },
     "author_signature": {
       "frames": 21,
       "total_cs": 168,
       "comment_bytes": 35751
     },
-    "custom_gif_rejected": true
+    "stock_signature": {
+      "frames": 24,
+      "total_cs": 168
+    },
+    "custom_gif_rejected": true,
+    "lesson": "自定义GIF结构与原厂/作者版有差异即被设备拒绝(v6/v8/v10-v14全拒);v9只改原厂GIF一字节通过,说明设备不查GIF内容字节、查结构类特征;v14帧数/时长/comment填充对齐作者版仍被拒,剩余差异:像素/色表内容、帧矩形、单帧数据量、comment长度(作者35751B vs v14 32854B),确切校验算法未破解"
   },
   "known_good": {
     "dc51869e4226203d70a3208813df5056e4be0446ae10613c0de90496fffd5802": {
@@ -31,31 +42,120 @@
   "history": [
     {
       "case": "v1 MD5未重算",
+      "result": "99% status=8被拒，车无恙",
+      "step": 4,
+      "date": "2026-12-04"
+    },
+    {
+      "case": "v2 MD5重算",
+      "result": "刷入成功（金字SEGWAYNINEBOT）",
+      "step": 0,
+      "date": "2026-12-04"
+    },
+    {
+      "case": "v5图标累积包",
+      "result": "刷入成功，仪表确认正常",
+      "step": 0,
+      "date": "2026-12-05"
+    },
+    {
+      "case": "v6写轮眼GIF",
       "result": "99% status=8被拒",
-      "step": 4
+      "step": 6,
+      "date": "2026-12-05"
     },
     {
-      "case": "v5图标",
-      "result": "刷入成功",
-      "step": 0
+      "case": "v7神威GIF",
+      "result": "未刷（与v8同一打法，作废勿刷）",
+      "step": 6,
+      "date": "2026-12-05"
     },
     {
-      "case": "v9 GIF一字节",
-      "result": "刷入成功",
-      "step": 6
+      "case": "v8神威GIF",
+      "result": "99% status=8被拒，填满槽位假设证伪",
+      "step": 6,
+      "date": "2026-12-05"
     },
     {
-      "case": "Kamui v10-v14",
-      "result": "全部被拒",
-      "step": 6
+      "case": "v9原厂GIF一字节诊断",
+      "result": "刷入成功100%，设备不查GIF内容字节",
+      "step": 6,
+      "date": "2026-12-06"
+    },
+    {
+      "case": "Kamui v10",
+      "result": "99% status=8被拒",
+      "step": 6,
+      "date": "2026-12-10"
+    },
+    {
+      "case": "Kamui v11",
+      "result": "99% status=8被拒",
+      "step": 6,
+      "date": "2026-12-08"
+    },
+    {
+      "case": "Kamui v12",
+      "result": "刷入失败（确切status未确认）",
+      "step": 6,
+      "date": "2026-12-11"
+    },
+    {
+      "case": "Kamui v13作者结构仿制",
+      "result": "刷入失败（确切status未确认）",
+      "step": 6,
+      "date": "2026-12-11"
+    },
+    {
+      "case": "Kamui v14",
+      "result": "刷入失败（确切status未确认），结构对齐作者版仍被拒",
+      "step": 6,
+      "date": "2026-12-12"
+    },
+    {
+      "case": "v15作者眼GIF一字节",
+      "result": "未刷（用户拒绝，勿刷）",
+      "step": 6,
+      "date": "2026-12-12"
+    },
+    {
+      "case": "v16全黑GIF诊断",
+      "result": "待刷，结果未报",
+      "step": 6,
+      "date": "2026-12-12"
+    },
+    {
+      "case": "v18功率面板+v5图标",
+      "result": "待刷，电压电流与2401 DIS适配未验",
+      "step": 9,
+      "date": "2026-12-15"
+    },
+    {
+      "case": "Mz MIX 2024 DIS刷FZ Mix 2025",
+      "result": "packet0 status=7被拒，DIS板不同（SN 2TDA≠0WDA）",
+      "step": 0,
+      "date": "2026-12-04"
+    },
+    {
+      "case": "F2z 110 Max DIS(2401)刷FZ Mix 2025",
+      "result": "刷入成功100%，显示56km/h，解除25显示上限",
+      "step": 0,
+      "date": "2026-12-08"
     },
     {
       "case": "power_menu v18.1 +13312B",
-      "result": "同款车刷入成功",
-      "step": 9
+      "result": "同款FZ Mix 2025刷入成功，分区追加上限≥13312B",
+      "step": 9,
+      "date": "2026-12-16"
+    },
+    {
+      "case": "DIS灯效移植v1(2401)",
+      "result": "待刷，单独一趟，配NinebotDebug v2.8.4灯效设置",
+      "step": 0,
+      "date": "2026-12-14"
     }
   ],
-  "checksum": "60ef34a5c34f629b0b904c9c3a86510a84ec595f8796249ff93f62ef7674794e",
+  "checksum": "21253f82d74cbea0b2699cffbd157ffdee9c433ccd110c8a3a8713454cd8b1e3",
   "card_keys": {
     "hashes": [
       "06578623e02cbd5ecd94dc47e38e7a98f9d75a86c2226cc011103b14ad405926",
@@ -77,6 +177,7 @@
       "a8d47f0cf0504f6c105482bb008b9c97a7941326633f8f3a6f36345eabe1f324",
       "ada4e5acb39479bd880a2b008853c2ffca2fa588b0ca1620d9e0ef11cece6d77",
       "c5170532bde44790cd232b1eec013bf47a27f9f845141550402ea7698b6be11cece6d77",
+      "c5170532bde44790cd232b1eec013bf47a27f9f845141550402ea7698b6be11e",
       "cd540aeb7ed2472a8ab366531716c15c75da6e5a68b46740b6b3e5dcf70b4bf3",
       "d1a533c8bee0f777e669c58d36fafce3a6abad83ce9f5ebfa4f642da5d8fdc5d",
       "db1f5fcd35c2f517533666e04ec4f04f8b68cf763d15321ce62a27bb76149704",
