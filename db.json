@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "db_version": 10,
+  "db_version": 11,
   "updated_at": "2026-12-17",
   "verified_append_limit": 13312,
   "verified_append_note": "power_menu v18.1 (+13312B) confirmed flashed on same model FZ Mix 2025, user confirmed 2026-12-16",
@@ -155,7 +155,7 @@
       "date": "2026-12-14"
     }
   ],
-  "checksum": "77a853c14262dc0ec502549585c751071f224712cdf543d889020fd0349fb5e2",
+  "checksum": "1b5c8e98f41e13d8c7b43407bf01ab5e6739ff63d457a03b1e5bc88ba8b00fcc",
   "card_keys": {
     "hashes": [
       "057118023529fdd3a5e8255b348baf3cb40c28bc32c1e6b2a6b4ec7a4c4dee87",
@@ -200,7 +200,12 @@
       "f9607c2d3278de318490c924219e1250bb64227fac17d47a40de48941bfe0cac"
     ],
     "revoked": [],
-    "redeemed": [],
+    "redeemed": [
+      {
+        "h": "3be85306288f00b08a032af3f96af6754850b099be5679b6c181339bfe431239",
+        "d": "403283b20cec72b9a3221c785d616730509425379154629c7c71ca76ab9e91c0"
+      }
+    ],
     "one_time": true,
     "note": "v5起卡密一次性:激活联网查redeemed,核销码登记后锁定设备;v5前已激活设备保留"
   }
