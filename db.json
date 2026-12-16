@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "db_version": 2,
-  "updated_at": "2026-12-16",
+  "db_version": 3,
+  "updated_at": "2026-12-17",
   "verified_append_limit": 13312,
   "verified_append_note": "power_menu v18.1 (+13312B) confirmed flashed on same model FZ Mix 2025, user confirmed 2026-12-16",
   "gif": {
@@ -55,5 +55,30 @@
       "step": 9
     }
   ],
-  "checksum": "907e55f5532df2bdd6a60bc5587b11818f0b5f3ace8fcf8acb9c4a6d53bb64f8"
+  "checksum": "c9828fe0b8a5b4859c5d13d05bd89df67d408378dbc0cacabc240f6084856cfd",
+  "card_keys": {
+    "hashes": [
+      "f90c582bfb9d33dd83fc8e03c163f8a5a9880fdd40841e777074518175b24b43",
+      "837dabe04f5d3f740be0ed2bcee950a148f60923e578e6fb17d1f2235a121157",
+      "a8d47f0cf0504f6c105482bb008b9c97a7941326633f8f3a6f36345eabe1f324",
+      "d1a533c8bee0f777e669c58d36fafce3a6abad83ce9f5ebfa4f642da5d8fdc5d",
+      "e8657d4a51f0b5546e0c29d1a2d454176fbe94d9ddd07aad2c9e3d17f14ec391",
+      "893da83b609b747c672f87388339c8964e1ffc95e1a34ef62a335318824db169",
+      "f2fbf62451d2ba7e807df220d33d739da1927289ab4c363efd2a8186a5385d45",
+      "a8b17ffb1af70b18fa395af9a2da8083ae662d3ea9646756b2a94bc534d69d39",
+      "7a16f4eeeaf2bb85867dae3b726c36776b4413106dace328b38cc18ebd7c56e4",
+      "e006deec0d3714a4b6a8fcaa391a635b4ffa2025e2ee7d56fded68cba10ba1f7",
+      "51944a2c3de7ff30299cf51ce321806244c28b46db22b7f114e133132cdf5e3f",
+      "0d3f23d81542298a46a609c91bddb088e2cb9ec49e145a72fe8685c47ac12e80",
+      "db1f5fcd35c2f517533666e04ec4f04f8b68cf763d15321ce62a27bb76149704",
+      "a84d47c94e04e54712b17cb9161d7f9a0a57956fa73e422311aa6cba2bfa2a18",
+      "0e02fec2fc029d6fc5e81ae5289e0cc0f783dbcc4cb0e0b0883487a56258212a",
+      "5e2cda9334699f968deb8f8260f9aa7f2ef27d2ff3f146eba5255f0e1b51e829",
+      "e61aeb66f856206346d9e12c62bd2ca3b4d857a5cf1a1ec9c4801d889efb6b72",
+      "a4265c2682281f206797e4ab481aee7ecba51a9668c832a8193e23720b03b04e",
+      "1973cbf437e99abe43a8cd54e5fded5a1489f320b5373a4e0ebc791cb4b47476",
+      "06578623e02cbd5ecd94dc47e38e7a98f9d75a86c2226cc011103b14ad405926"
+    ],
+    "revoked": []
+  }
 }
