@@ -1,7 +1,49 @@
 {
-  "version_code": 7,
-  "version_name": "7.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v7.apk.b64",
-  "sha256": "3cd2133c6230ac02b1890caf3664cf8c5babc6c49d2a9f322ecfa5594a96a01f",
-  "notes": "v7：界面动画（入场/按钮/9步进度/结论卡/预览切换/激活对勾）；未激活也可更新数据库和APP"
+  "version_code": 8,
+  "version_name": "8.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v8.apk.b64",
+  "sha256": "e3d47bd54e58f7b12932881c83ae1a77b4426139cb83d18852f292fdfe3b7dba",
+  "notes": "v8：多页布局+专门更新页（当前/最新版本对比、更新日志、数据源状态、下载进度）；未激活也可进更新/设置",
+  "changelog": [
+    {
+      "version_code": 8,
+      "date": "2026-12-17",
+      "notes": "多页布局（首页/结果/历史/更新/设置，底部导航）+专门更新页：当前/最新版本对比、更新日志、数据源状态与延迟、下载进度、安装按钮。未激活也可进更新/设置，校验页锁定。"
+    },
+    {
+      "version_code": 7,
+      "date": "2026-12-17",
+      "notes": "界面动画（入场/按钮/9步进度/结论卡/预览切换/激活对勾）；未激活也可更新数据库和APP。"
+    },
+    {
+      "version_code": 6,
+      "date": "2026-12-17",
+      "notes": "修复镜像旧数据库覆盖新版导致新卡密无效：旧版不覆盖缓存、卡密哈希只增不减。"
+    },
+    {
+      "version_code": 5,
+      "date": "2026-12-17",
+      "notes": "卡密一次性使用，激活联网查已用名单、绑定本机，核销码登记锁定。"
+    },
+    {
+      "version_code": 4,
+      "date": "2026-12-17",
+      "notes": "深色仪表风UI、新启动图标、卡密激活、包信息自动识别（车型/板号/版本）、界面预览示意图。"
+    },
+    {
+      "version_code": 3,
+      "date": "2026-12-17",
+      "notes": "联网更新通：jsDelivr+raw双源，APP自更新下载校验安装。"
+    },
+    {
+      "version_code": 2,
+      "date": "2026-12-16",
+      "notes": "数据库v2：power_menu同款实测记为实证，分区上限≥13312B，刷入结论/功能风险双层，署名邇abc。"
+    },
+    {
+      "version_code": 1,
+      "date": "2026-12-16",
+      "notes": "首版：9步IAP校验模拟，红黄绿结论。"
+    }
+  ]
 }
