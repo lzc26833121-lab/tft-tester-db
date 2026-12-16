@@ -2,6 +2,6 @@
   "version_code": 4,
   "version_name": "4.0",
   "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v4.apk.b64",
-  "sha256": "bd7c122f939eb6eea394bc767c47524f06502ca4c5a1adda59fc27b1bb4923df",
+  "sha256": "d9e3ef1799307a6cf33be054f71bae48b3ab035bf99a40b6db124a3567b90974",
   "notes": "v4：深色仪表风UI大改+卡密激活+包信息识别+界面预览（按包内资源重建示意图）"
 }
