@@ -1,7 +1,7 @@
 {
-  "version_code": 6,
-  "version_name": "6.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v6.apk.b64",
-  "sha256": "7c209dd882dcb0ce496f4da0e00544b06a3ee091124eb726545af14a87bc6ee2",
-  "notes": "v6：修复镜像旧版数据库覆盖新版缓存导致新卡密无效"
+  "version_code": 7,
+  "version_name": "7.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v7.apk.b64",
+  "sha256": "3cd2133c6230ac02b1890caf3664cf8c5babc6c49d2a9f322ecfa5594a96a01f",
+  "notes": "v7：界面动画（入场/按钮/9步进度/结论卡/预览切换/激活对勾）；未激活也可更新数据库和APP"
 }
