@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "db_version": 11,
+  "db_version": 12,
   "updated_at": "2026-12-17",
   "verified_append_limit": 13312,
   "verified_append_note": "power_menu v18.1 (+13312B) confirmed flashed on same model FZ Mix 2025, user confirmed 2026-12-16",
@@ -155,7 +155,7 @@
       "date": "2026-12-14"
     }
   ],
-  "checksum": "1b5c8e98f41e13d8c7b43407bf01ab5e6739ff63d457a03b1e5bc88ba8b00fcc",
+  "checksum": "976f3a214e370c53f0e50d1fdac76b518f22b5268e788dc8af170716e319edbf",
   "card_keys": {
     "hashes": [
       "057118023529fdd3a5e8255b348baf3cb40c28bc32c1e6b2a6b4ec7a4c4dee87",
@@ -204,6 +204,10 @@
       {
         "h": "3be85306288f00b08a032af3f96af6754850b099be5679b6c181339bfe431239",
         "d": "403283b20cec72b9a3221c785d616730509425379154629c7c71ca76ab9e91c0"
+      },
+      {
+        "h": "8065de7eb073f158a0692c26faee1bd48b948c7064738c6be0e73cfafe74fba6",
+        "d": ""
       }
     ],
     "one_time": true,
