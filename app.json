@@ -1,7 +1,7 @@
 {
-  "version_code": 5,
-  "version_name": "5.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v5.apk.b64",
-  "sha256": "01a5b73bece471853e3dab6c2ad76385b21cea6e2671ed6bc94aaedf59763670",
-  "notes": "v5：卡密改为一次性使用（激活联网校验已用名单+绑定设备），老设备已激活保留"
+  "version_code": 6,
+  "version_name": "6.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v6.apk.b64",
+  "sha256": "7c209dd882dcb0ce496f4da0e00544b06a3ee091124eb726545af14a87bc6ee2",
+  "notes": "v6：修复镜像旧版数据库覆盖新版缓存导致新卡密无效"
 }
