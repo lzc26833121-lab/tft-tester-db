@@ -2,6 +2,6 @@
   "version_code": 3,
   "version_name": "3.0",
   "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v3.apk.b64",
-  "sha256": "470547fb8e33e59c001ea378e70b010486f28a46f3dfe1a44573941660a08924",
-  "notes": "v3：默认数据源换jsDelivr镜像（国内相对可达），自更新支持base64分发"
+  "sha256": "2eb578725848bbf6582e0cf952309296017ff878fc81d715edbc8dd1306b2601",
+  "notes": "v3：默认数据源jsDelivr+raw双源取新版（国内相对可达），自更新支持base64分发"
 }
