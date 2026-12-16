@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "db_version": 8,
+  "db_version": 9,
   "updated_at": "2026-12-17",
   "verified_append_limit": 13312,
   "verified_append_note": "power_menu v18.1 (+13312B) confirmed flashed on same model FZ Mix 2025, user confirmed 2026-12-16",
@@ -21,7 +21,7 @@
       "total_cs": 168
     },
     "custom_gif_rejected": true,
-    "lesson": "自定义GIF结构与原厂/作者版有差异即被设备拒绝(v6/v8/v10-v14全拒);v9只改原厂GIF一字节通过,说明设备不查GIF内容字节、查结构类特征;v14帧数/时长/comment填充对齐作者版仍被拒,剩余差异:像素/色表内容、帧矩形、单帧数据量、comment长度(作者35751B vs v14 32854B),确切校验算法未破解"
+    "lesson": "自定义GIF结构与原厂\/作者版有差异即被设备拒绝(v6\/v8\/v10-v14全拒);v9只改原厂GIF一字节通过,说明设备不查GIF内容字节、查结构类特征;v14帧数\/时长\/comment填充对齐作者版仍被拒,剩余差异:像素\/色表内容、帧矩形、单帧数据量、comment长度(作者35751B vs v14 32854B),确切校验算法未破解"
   },
   "known_good": {
     "dc51869e4226203d70a3208813df5056e4be0446ae10613c0de90496fffd5802": {
@@ -138,7 +138,7 @@
     },
     {
       "case": "F2z 110 Max DIS(2401)刷FZ Mix 2025",
-      "result": "刷入成功100%，显示56km/h，解除25显示上限",
+      "result": "刷入成功100%，显示56km\/h，解除25显示上限",
       "step": 0,
       "date": "2026-12-08"
     },
@@ -155,27 +155,36 @@
       "date": "2026-12-14"
     }
   ],
-  "checksum": "e8c04465501df88b5568cba6d54914abeabc17fa0e601b0c3ab4890d0f3cd748",
+  "checksum": "f497dca6cada1ea164f5c7ab1edbe692a1209adfed64d9efea656302cc646530",
   "card_keys": {
     "hashes": [
+      "057118023529fdd3a5e8255b348baf3cb40c28bc32c1e6b2a6b4ec7a4c4dee87",
       "06578623e02cbd5ecd94dc47e38e7a98f9d75a86c2226cc011103b14ad405926",
       "0d3f23d81542298a46a609c91bddb088e2cb9ec49e145a72fe8685c47ac12e80",
       "0e02fec2fc029d6fc5e81ae5289e0cc0f783dbcc4cb0e0b0883487a56258212a",
       "1973cbf437e99abe43a8cd54e5fded5a1489f320b5373a4e0ebc791cb4b47476",
+      "19b968530aaa730b8f461c0ac5258bfbc5b0e5b32874f37bd4170dea69a5fb1d",
+      "2a84a7ba7bcee47bb44a71743c9ee7aae94ea427ec8a9678ff9d17fde3b3e0fd",
+      "305048825792cb76025f092d7c208f3804836e412c6ba6181c9eb879420cfdb4",
+      "3be85306288f00b08a032af3f96af6754850b099be5679b6c181339bfe431239",
+      "42a20877a8420db049938778f38b7ce853b6ce2d5ec59af894d459ca1f370d0c",
       "51944a2c3de7ff30299cf51ce321806244c28b46db22b7f114e133132cdf5e3f",
       "5e2cda9334699f968deb8f8260f9aa7f2ef27d2ff3f146eba5255f0e1b51e829",
       "604153385a8b01e42cf434782c88d48ff4db2c5f0eac235ca43755e28cc2bf8c",
       "71b30d0f09ced2acbefb579c7e132e8627f64c602e10c17f694b7c52b6c0519d",
       "7a16f4eeeaf2bb85867dae3b726c36776b4413106dace328b38cc18ebd7c56e4",
+      "8065de7eb073f158a0692c26faee1bd48b948c7064738c6be0e73cfafe74fba6",
       "81793d1ef871e78e208d982ba97b843217996eb7fb92c6094c76e3038434d104",
       "837dabe04f5d3f740be0ed2bcee950a148f60923e578e6fb17d1f2235a121157",
       "893da83b609b747c672f87388339c8964e1ffc95e1a34ef62a335318824db169",
       "975baf692aef7e9195a8c497ec7538f5b4bbb3fcf531728f8175d27ed245d025",
       "a4265c2682281f206797e4ab481aee7ecba51a9668c832a8193e23720b03b04e",
+      "a63d60d8ea7f7d5adf0ce92fac38953a671ab2166e71c0525afc9521bf010c12",
       "a84d47c94e04e54712b17cb9161d7f9a0a57956fa73e422311aa6cba2bfa2a18",
       "a8b17ffb1af70b18fa395af9a2da8083ae662d3ea9646756b2a94bc534d69d39",
       "a8d47f0cf0504f6c105482bb008b9c97a7941326633f8f3a6f36345eabe1f324",
       "ada4e5acb39479bd880a2b008853c2ffca2fa588b0ca1620d9e0ef11cece6d77",
+      "b277e7c518e420e712da4b86370acb8a335941d43facd579e4eea4a6b2e97b5d",
       "c5170532bde44790cd232b1eec013bf47a27f9f845141550402ea7698b6be11e",
       "cd540aeb7ed2472a8ab366531716c15c75da6e5a68b46740b6b3e5dcf70b4bf3",
       "d1a533c8bee0f777e669c58d36fafce3a6abad83ce9f5ebfa4f642da5d8fdc5d",
@@ -185,6 +194,7 @@
       "e61aeb66f856206346d9e12c62bd2ca3b4d857a5cf1a1ec9c4801d889efb6b72",
       "e8657d4a51f0b5546e0c29d1a2d454176fbe94d9ddd07aad2c9e3d17f14ec391",
       "ea83a2360c6af5502dbadec6b1be886b14c0b8a5e05797600a6e6e2ec5066b22",
+      "f0b111fa26c8315e5abf8684a1128c5286ea5cb879c8db56559c31155a08c3fb",
       "f2fbf62451d2ba7e807df220d33d739da1927289ab4c363efd2a8186a5385d45",
       "f90c582bfb9d33dd83fc8e03c163f8a5a9880fdd40841e777074518175b24b43",
       "f9607c2d3278de318490c924219e1250bb64227fac17d47a40de48941bfe0cac"
