@@ -1,7 +1,7 @@
 {
-  "version_code": 4,
-  "version_name": "4.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v4.apk.b64",
-  "sha256": "d9e3ef1799307a6cf33be054f71bae48b3ab035bf99a40b6db124a3567b90974",
-  "notes": "v4：深色仪表风UI大改+卡密激活+包信息识别+界面预览（按包内资源重建示意图）"
+  "version_code": 5,
+  "version_name": "5.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v5.apk.b64",
+  "sha256": "01a5b73bece471853e3dab6c2ad76385b21cea6e2671ed6bc94aaedf59763670",
+  "notes": "v5：卡密改为一次性使用（激活联网校验已用名单+绑定设备），老设备已激活保留"
 }
