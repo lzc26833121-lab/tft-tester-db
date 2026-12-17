@@ -1,0 +1,70 @@
+{
+  "firmware_version": 1,
+  "updated_at": "2026-12-17",
+  "items": [
+    {
+      "id": "fz-mix-2025-dis-stock-2401",
+      "name": "FZ Mix 2025 原厂 DIS（2401 回滚包）",
+      "type": "DIS",
+      "version": "2401",
+      "size": 423320,
+      "sha256": "d75f06bab03a5d5c774066b00f5dfb3878c66dee5dfe8e1d795459dbad4740f2",
+      "file": "F2Z_110MAX_DIS_2401_stock.bin",
+      "url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/firmware/F2Z_110MAX_DIS_2401_stock.bin.b64",
+      "url_raw": "https://raw.githubusercontent.com/lzc26833121-lab/tft-tester-db/main/firmware/F2Z_110MAX_DIS_2401_stock.bin.b64",
+      "verdict": "GREEN",
+      "functional_verdict": "YELLOW",
+      "conclusion": "Validator实测：刷入GREEN / 功能YELLOW，容器校验通过（DIS仍保留风险确认）",
+      "source": "NinebotDebug公开包 repo/app/src/main/assets/（即lighting-port的stock_recovery）",
+      "notes": "2401原厂版回滚包。刷回后25 km/h显示上限回来。DIS刷入保留一次风险确认。"
+    },
+    {
+      "id": "fz-mix-2025-dis-display-2401",
+      "name": "仪表显示解速 DIS（2401，仅显示）",
+      "type": "DIS",
+      "version": "2401",
+      "size": 423320,
+      "sha256": "30f8b20f906e0fbe3b8988970099cb7aa4873ebe4c53358f57671ee8e0fb37e0",
+      "file": "F2Z_110MAX_DIS_2401_speed.bin",
+      "url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/firmware/F2Z_110MAX_DIS_2401_speed.bin.b64",
+      "url_raw": "https://raw.githubusercontent.com/lzc26833121-lab/tft-tester-db/main/firmware/F2Z_110MAX_DIS_2401_speed.bin.b64",
+      "verdict": "GREEN",
+      "functional_verdict": "YELLOW",
+      "conclusion": "Validator实测：刷入GREEN / 功能YELLOW，容器校验通过（DIS仍保留风险确认）；显示字节0x2CF99=0xe0",
+      "source": "NinebotDebug公开包 repo/app/src/main/assets/；与原厂2401仅差显示字节0x2CF99（0xDD→0xE0）+头部CRC（lighting-port/REPORT.md已证单字节）",
+      "notes": "仅解除仪表显示上限，不改电机/控制器性能（非性能解锁固件）。用户2026-12-08实刷同类包仪表显示56 km/h。不是Mz MIX 2024 v601包。DIS刷入保留一次风险确认。"
+    },
+    {
+      "id": "tft-v341-stock",
+      "name": "原厂 TFT v341（Z019CYX25E8C8297）",
+      "type": "TFT",
+      "version": "v341",
+      "size": 1791280,
+      "sha256": "6610f143cc2c11b0ede7815db923e775f0751aea42653995b7eb063c02583bfa",
+      "file": "TFT_Z019CYX25E8C8297_v341_blueEncrypt.bin",
+      "url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/firmware/TFT_Z019CYX25E8C8297_v341_blueEncrypt.bin.b64",
+      "url_raw": "https://raw.githubusercontent.com/lzc26833121-lab/tft-tester-db/main/firmware/TFT_Z019CYX25E8C8297_v341_blueEncrypt.bin.b64",
+      "verdict": "GREEN",
+      "functional_verdict": "GREEN",
+      "conclusion": "Validator实测：刷入GREEN / 功能GREEN，可刷，未命中已知拒绝条件",
+      "source": "NinebotDebug公开包 repo/app/src/main/assets/",
+      "notes": "原厂TFT回滚包。"
+    },
+    {
+      "id": "tft-v341-v5",
+      "name": "TFT v5 累积版（白色九号字形+九号，红色R）",
+      "type": "TFT",
+      "version": "v341 · v5累积版",
+      "size": 1791280,
+      "sha256": "9e15e68df44427bcbac4809db9339f43d227efeb62c49dc7d4f3e42fbc941971",
+      "file": "TFT_Z019CYX25E8C8297_v341_NINEBOT_R_GLYPH_v5.bin",
+      "url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/firmware/TFT_Z019CYX25E8C8297_v341_NINEBOT_R_GLYPH_v5.bin.b64",
+      "url_raw": "https://raw.githubusercontent.com/lzc26833121-lab/tft-tester-db/main/firmware/TFT_Z019CYX25E8C8297_v341_NINEBOT_R_GLYPH_v5.bin.b64",
+      "verdict": "GREEN",
+      "functional_verdict": "GREEN",
+      "conclusion": "Validator实测：刷入GREEN / 功能GREEN，可刷，未命中已知拒绝条件",
+      "source": "用户累积版 out/TFT_Z019CYX25E8C8297_v341_NINEBOT_R_GLYPH_v5.bin",
+      "notes": "顶部白色Ninebot字形+九号、红色粗体R、RANGE图标换Ninebot字形。"
+    }
+  ]
+}
