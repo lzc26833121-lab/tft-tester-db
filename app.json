@@ -1,10 +1,15 @@
 {
-  "version_code": 11,
-  "version_name": "11.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v11.apk.b64",
-  "sha256": "fcb6e5ea2cf2258ad664fcd368055ddf21d6ac89c0c7b318c8918ccb741e2b93",
-  "notes": "v11：刷入页蓝牙：列出全部扫描设备（名称/地址/信号强度，含未命名），九号设备置顶高亮；记住上次车辆，进刷入页自动扫描并连接FZ Mix 2025，可手动断开/点列表换设备；蓝牙/定位权限中文说明与授权后自动续扫。",
+  "version_code": 12,
+  "version_name": "12.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v12.apk.b64",
+  "sha256": "bda372841dc1c9de735ca7b4a8c25f35b6d5c1af90c1552eae0dbc5eea1af57e",
+  "notes": "v12：开屏动画：仪表弧线扫过+指针摆动+对勾，标题淡入，约1.2秒点按可跳过；署名充田科技 · 飞库工作室 · 邇abc（开屏下方与设置页同步）。含v11全部蓝牙列表与FZ25自动连接。",
   "changelog": [
+    {
+      "version_code": 12,
+      "date": "2026-12-17",
+      "notes": "开屏动画：仪表弧线扫过+指针摆动+对勾，标题淡入，约1.2秒点按可跳过；署名充田科技 · 飞库工作室 · 邇abc（开屏下方与设置页同步）。含v11全部蓝牙列表与FZ25自动连接。"
+    },
     {
       "version_code": 11,
       "date": "2026-12-17",
