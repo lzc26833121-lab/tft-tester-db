@@ -1,10 +1,15 @@
 {
-  "version_code": 10,
-  "version_name": "10.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v10.apk.b64",
-  "sha256": "da454ffc2a109f3ad48f831e323d21ccb887fde076792af472603ca739bd406c",
-  "notes": "v10：新增刷入页TFT/DIS蓝牙刷入；检测器TFT/DIS双通道自动识别；含v9自动清镜像缓存。实车刷入未验证，先用已知好包v9验证TFT通道。",
+  "version_code": 11,
+  "version_name": "11.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v11.apk.b64",
+  "sha256": "fcb6e5ea2cf2258ad664fcd368055ddf21d6ac89c0c7b318c8918ccb741e2b93",
+  "notes": "v11：刷入页蓝牙：列出全部扫描设备（名称/地址/信号强度，含未命名），九号设备置顶高亮；记住上次车辆，进刷入页自动扫描并连接FZ Mix 2025，可手动断开/点列表换设备；蓝牙/定位权限中文说明与授权后自动续扫。",
   "changelog": [
+    {
+      "version_code": 11,
+      "date": "2026-12-17",
+      "notes": "刷入页蓝牙：列出全部扫描设备（名称/地址/信号强度，含未命名），九号设备置顶高亮；记住上次车辆，进刷入页自动扫描并连接FZ Mix 2025，可手动断开/点列表换设备；蓝牙/定位权限中文说明与授权后自动续扫。"
+    },
     {
       "version_code": 10,
       "date": "2026-12-17",
