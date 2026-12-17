@@ -1,10 +1,15 @@
 {
-  "version_code": 16,
-  "version_name": "16.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v16.apk.b64",
-  "sha256": "a72bf2c57de09404f86bbba080b5bb431b4ea458d8fb0d2ee1bf2bd42a82431e",
-  "notes": "v16：新增固件库（首页/刷入页入口，底部四栏不变）：首批4份固件——FZ Mix 2025原厂DIS 2401回滚包、仪表显示解速DIS 2401（仅显示，非性能解锁）、原厂TFT v341、TFT v5累积版，列表显示类型/版本/大小/检测结论/SHA256，可改名（只存本机）；清单+固件在线推送（jsDelivr+raw双源），新增固件不用重装APP，下载后SHA256校验通过才缓存可用，已缓存可离线检测刷入，仍走GREEN直接刷/YELLOW·RED二次提醒/DIS一次风险确认。本版合并v15及此前全部内容：APP改名充田九号工具、蓝牙通知描述符写入修复、导出脱敏日志、蓝牙设备单独弹窗页、底部四栏导航（首页/刷入/历史/我的），还没更新v15的一次更新到位。署名充田科技 · 飞库工作室 · 邇abc。",
+  "version_code": 17,
+  "version_name": "17.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v17.apk.b64",
+  "sha256": "2cc49a704303051a735a4ab01fd9e6a1a22115ec1756b37252af504ceb7589eb",
+  "notes": "v17：蓝牙设备界面重做：卡片式设备列表、信号强度条、九号车辆高亮徽章（车型+序列号脱敏）、已记住车辆标记、扫描雷达动画、连接中旋转指示、空状态提示、下拉刷新重新扫描。署名充田科技 · 飞库工作室 · 邇abc。",
   "changelog": [
+    {
+      "version_code": 17,
+      "date": "2026-12-17",
+      "notes": "v17：蓝牙设备界面重做：卡片式设备列表、信号强度条、九号车辆高亮徽章（车型+序列号脱敏）、已记住车辆标记、扫描雷达动画、连接中旋转指示、空状态提示、下拉刷新重新扫描。署名充田科技 · 飞库工作室 · 邇abc。"
+    },
     {
       "version_code": 16,
       "date": "2026-12-17",
