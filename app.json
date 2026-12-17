@@ -1,10 +1,15 @@
 {
-  "version_code": 17,
-  "version_name": "17.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v17.apk.b64",
-  "sha256": "2cc49a704303051a735a4ab01fd9e6a1a22115ec1756b37252af504ceb7589eb",
-  "notes": "v17：蓝牙设备界面重做：卡片式设备列表、信号强度条、九号车辆高亮徽章（车型+序列号脱敏）、已记住车辆标记、扫描雷达动画、连接中旋转指示、空状态提示、下拉刷新重新扫描。署名充田科技 · 飞库工作室 · 邇abc。",
+  "version_code": 18,
+  "version_name": "18.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v18.apk.b64",
+  "sha256": "ab6a71f2d14541306f4ee919eac691b81a96e36aa6fadd583b06955a692938b0",
+  "notes": "v18：双APP互认激活：与充田代理同签名互认，任一已激活另一个自动激活，也可各自输卡密（同一套卡密池）。署名充田科技 · 飞库工作室 · 邇abc。",
   "changelog": [
+    {
+      "version_code": 18,
+      "date": "2026-12-17",
+      "notes": "v18：双APP互认激活：与充田代理同签名互认，任一已激活另一个自动激活，也可各自输卡密（同一套卡密池）。署名充田科技 · 飞库工作室 · 邇abc。"
+    },
     {
       "version_code": 17,
       "date": "2026-12-17",
