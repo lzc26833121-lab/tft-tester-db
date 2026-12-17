@@ -1,10 +1,20 @@
 {
-  "version_code": 8,
-  "version_name": "8.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v8.apk.b64",
-  "sha256": "e3d47bd54e58f7b12932881c83ae1a77b4426139cb83d18852f292fdfe3b7dba",
-  "notes": "v8：多页布局+专门更新页（当前/最新版本对比、更新日志、数据源状态、下载进度）；未激活也可进更新/设置",
+  "version_code": 10,
+  "version_name": "10.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v10.apk.b64",
+  "sha256": "da454ffc2a109f3ad48f831e323d21ccb887fde076792af472603ca739bd406c",
+  "notes": "v10：新增刷入页TFT/DIS蓝牙刷入；检测器TFT/DIS双通道自动识别；含v9自动清镜像缓存。实车刷入未验证，先用已知好包v9验证TFT通道。",
   "changelog": [
+    {
+      "version_code": 10,
+      "date": "2026-12-17",
+      "notes": "新增刷入页：扫描/连接/临时配对/认证，TFT与DIS蓝牙IAP刷入，进度与状态码实时显示，结果记历史。GREEN直接刷，YELLOW/RED二次提醒后可继续，DIS保留风险确认。检测器支持TFT/DIS自动识别（magic/结构），识别不出弹窗手选。含v9自动清jsDelivr镜像缓存。"
+    },
+    {
+      "version_code": 9,
+      "date": "2026-12-17",
+      "notes": "检查更新/更新数据库前先清jsDelivr镜像缓存。"
+    },
     {
       "version_code": 8,
       "date": "2026-12-17",
