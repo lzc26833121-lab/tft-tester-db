@@ -1,10 +1,15 @@
 {
-  "version_code": 20,
-  "version_name": "20.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v20.apk.b64",
-  "sha256": "fe99b8d8916d5c1c4397f48b438eecb614a804190972d488df41ac966bd32b50",
-  "notes": "v20：卡密模拟联网校验：已激活进APP先转圈校验（校验卡密/绑定状态/核销名单），期间刷入/历史真锁不可点，转完显示已激活对勾，点进入首页才进，不再直接跳首页。含v19门禁修复。署名充田科技 · 飞库工作室 · 邇abc。",
+  "version_code": 21,
+  "version_name": "21.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v21.apk.b64",
+  "sha256": "d7d3a95b7fcc1b4f68762c9257b68f241c120091eaee94a8a23c333a4c148d0d",
+  "notes": "v21：卡密模拟联网校验转圈延长到约4秒（校验卡密/绑定状态/核销名单三阶段），校验通过显示已激活对勾后自动进入首页，不用手动点。署名充田科技 · 飞库工作室 · 邇abc。",
   "changelog": [
+    {
+      "version_code": 21,
+      "date": "2026-12-18",
+      "notes": "v21：卡密模拟联网校验转圈延长到约4秒（校验卡密/绑定状态/核销名单三阶段），校验通过显示已激活对勾后自动进入首页，不用手动点。署名充田科技 · 飞库工作室 · 邇abc。"
+    },
     {
       "version_code": 20,
       "date": "2026-12-17",
