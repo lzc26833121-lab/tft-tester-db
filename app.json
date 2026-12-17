@@ -1,10 +1,15 @@
 {
-  "version_code": 19,
-  "version_name": "19.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v19.apk.b64",
-  "sha256": "e1b8a80098d3dc8f19cc29458bbe1fafcb43f31a741d315095aa0cb16c80321d",
-  "notes": "v19：修复卡密门禁显示不一致：启动先加载本地缓存数据库再判激活，已激活不再误显示锁头；未激活时刷入/历史页锁定不可点，激活通过后解锁。转圈动画保留。署名充田科技 · 飞库工作室 · 邇abc。",
+  "version_code": 20,
+  "version_name": "20.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v20.apk.b64",
+  "sha256": "fe99b8d8916d5c1c4397f48b438eecb614a804190972d488df41ac966bd32b50",
+  "notes": "v20：卡密模拟联网校验：已激活进APP先转圈校验（校验卡密/绑定状态/核销名单），期间刷入/历史真锁不可点，转完显示已激活对勾，点进入首页才进，不再直接跳首页。含v19门禁修复。署名充田科技 · 飞库工作室 · 邇abc。",
   "changelog": [
+    {
+      "version_code": 20,
+      "date": "2026-12-17",
+      "notes": "v20：卡密模拟联网校验：已激活进APP先转圈校验（校验卡密/绑定状态/核销名单），期间刷入/历史真锁不可点，转完显示已激活对勾，点进入首页才进，不再直接跳首页。含v19门禁修复。署名充田科技 · 飞库工作室 · 邇abc。"
+    },
     {
       "version_code": 19,
       "date": "2026-12-17",
