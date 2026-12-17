@@ -1,10 +1,15 @@
 {
-  "version_code": 13,
-  "version_name": "13.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v13.apk.b64",
-  "sha256": "8c42e49af9b75ac50b17004d20dc823b913bc8090da0517171062ce876e50c73",
-  "notes": "v13：蓝牙自动连接改按序列号：九号广播名就是车辆序列号（不是型号），车型只作标注（含补2TDA=FZ Mix 2025及九号调试车型代号表）。首次请点选你的车连接一次记住序列号，之后进刷入页只自动连接序列号完全一致的车；没记住/换车/多台九号时不自动连，请点选确认。NBNavi为仪表导航通道不自动连；无序列号的疑似九号设备也不自动连。署名充田科技 · 飞库工作室 · 邇abc。",
+  "version_code": 14,
+  "version_name": "14.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v14.apk.b64",
+  "sha256": "a2ddebf96195eaab53ab1d5b8589fb1c6c564c6d0cac4fb06ac5962613b2b4bf",
+  "notes": "v14：修复刷入页蓝牙通知描述符写入失败（Android 13+新版接口+重试3次+停止循环重连）；一键导出脱敏日志；蓝牙设备列表单独弹窗页；底部导航合并四栏：首页/刷入/历史/我的。署名充田科技 · 飞库工作室 · 邇abc。",
   "changelog": [
+    {
+      "version_code": 14,
+      "date": "2026-12-17",
+      "notes": "修复刷入页蓝牙通知描述符写入失败（Android 13+新版接口+重试3次+停止循环重连）；一键导出脱敏日志；蓝牙设备列表单独弹窗页；底部导航合并四栏：首页/刷入/历史/我的。署名充田科技 · 飞库工作室 · 邇abc。"
+    },
     {
       "version_code": 13,
       "date": "2026-12-17",
