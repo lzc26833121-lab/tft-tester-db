@@ -1,26 +1,26 @@
 {
-  "version_code": 311,
-  "version_name": "31.1",
-  "notes": "小更新：更新机制改成和充田代理一样，增量补丁小更新优先、整包分片回退；版本号小更新vX.Y、大更新进整数。v31旧版请先装整包v31.1一次，之后走补丁。",
-  "sha256": "58f2bef102212a97622b0a0d5d899f31dae338181e7eb89c47701f8e246611d8",
-  "size": 1357384,
+  "version_code": 312,
+  "version_name": "31.2",
+  "notes": "小更新：修工坊难滑动，预览默认不抢手势、点拖动裁剪才调构图；开通Mz24主题包刷入，二次提醒不硬拦，回滚分趟，目标Mz24 v341同TFT板。",
+  "sha256": "f2dba8d0cd1787a442e8a3c6a7425a6e5750d43b04caeaf992543c5847674d58",
+  "size": 1361480,
   "parts": [
     {
-      "name": "tft-tester-v31.1.apk.part01.b64",
+      "name": "tft-tester-v31.2.apk.part01.b64",
       "size": 1048576,
-      "sha256": "240e8cece91bf742973918aaa77964d252e20948005e87b78176595275df24cf"
+      "sha256": "67d0c548a5354f875fe1074e83fe1edb506055ed0ffe19dd8996d2739378f885"
     },
     {
-      "name": "tft-tester-v31.1.apk.part02.b64",
-      "size": 308808,
-      "sha256": "33f0e30456269537cab2d11e0fc942d33963ad50d7b63b2a5e2fa26eb6265bae"
+      "name": "tft-tester-v31.2.apk.part02.b64",
+      "size": 312904,
+      "sha256": "fd3f4fbcbeb4d82c47535dc7582f855d7fa410b07dcc1b1e22c4ebb3ae8ab472"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v31.1.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v31.2.apk.b64",
   "patch": {
-    "from_version": 31,
-    "name": "tft-tester-v31-to-v31.1.patch.b64",
-    "size": 131013,
-    "sha256": "784d6776f6d524a720c1b7572db01f5b04f48a8f7a8f75b0945ffa2d1cc71e9e"
+    "from_version": 31.1,
+    "name": "tft-tester-v31.1-to-v31.2.patch.b64",
+    "size": 135109,
+    "sha256": "60fcafc2acbb694c5755f66043bbe5dd1ad6220dbf17ea7ec6339c1b339cdb57"
   }
 }
