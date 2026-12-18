@@ -1,7 +1,26 @@
 {
-  "version_code": 31,
-  "version_name": "31.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v31.apk.b64",
-  "sha256": "e4ca3230eac6f496f31b47b23c16dce23be9968ab2dcb17045bc73fa61458a06",
-  "notes": "v31大更新：新增透明主题工坊。选图、拖动裁剪缩放、底板透明度/文字亮度、仪表模拟预览、生成预览并校验、导出独立LZPI。基线识别FZ Mix 2025 v341/power_menu；透明可刷包依赖未搬入的overlay/布局代码且目标为24款Mz MIX，布局不匹配拒绝生成/刷入，避免写坏GIF区。流程参考MIT开源NinebotDebug，保留声明，未搬主题图/叠加层/固件assets，解速不碰。"
+  "version_code": 311,
+  "version_name": "31.1",
+  "notes": "小更新：更新机制改成和充田代理一样，增量补丁小更新优先、整包分片回退；版本号小更新vX.Y、大更新进整数。v31旧版请先装整包v31.1一次，之后走补丁。",
+  "sha256": "58f2bef102212a97622b0a0d5d899f31dae338181e7eb89c47701f8e246611d8",
+  "size": 1357384,
+  "parts": [
+    {
+      "name": "tft-tester-v31.1.apk.part01.b64",
+      "size": 1048576,
+      "sha256": "240e8cece91bf742973918aaa77964d252e20948005e87b78176595275df24cf"
+    },
+    {
+      "name": "tft-tester-v31.1.apk.part02.b64",
+      "size": 308808,
+      "sha256": "33f0e30456269537cab2d11e0fc942d33963ad50d7b63b2a5e2fa26eb6265bae"
+    }
+  ],
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v31.1.apk.b64",
+  "patch": {
+    "from_version": 31,
+    "name": "tft-tester-v31-to-v31.1.patch.b64",
+    "size": 131013,
+    "sha256": "784d6776f6d524a720c1b7572db01f5b04f48a8f7a8f75b0945ffa2d1cc71e9e"
+  }
 }

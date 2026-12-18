@@ -1,6 +1,6 @@
 {
-  "firmware_version": 1,
-  "updated_at": "2026-12-17",
+  "firmware_version": 2,
+  "updated_at": "2026-12-18",
   "items": [
     {
       "id": "fz-mix-2025-dis-stock-2401",
@@ -65,6 +65,22 @@
       "conclusion": "Validator实测：刷入GREEN / 功能GREEN，可刷，未命中已知拒绝条件",
       "source": "用户累积版 out/TFT_Z019CYX25E8C8297_v341_NINEBOT_R_GLYPH_v5.bin",
       "notes": "顶部白色Ninebot字形+九号、红色粗体R、RANGE图标换Ninebot字形。"
+    },
+    {
+      "id": "tft-v341-power-menu-v18.1",
+      "name": "TFT 二级菜单 power_menu v18.1（xyll）",
+      "type": "TFT",
+      "version": "v341 · power_menu v18.1",
+      "size": 1804592,
+      "sha256": "dc51869e4226203d70a3208813df5056e4be0446ae10613c0de90496fffd5802",
+      "file": "TFT_Z019CYX25E8C8297_v341_power_menu_v18_1_blueEncrypt_3_xyll.bin",
+      "url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/firmware/TFT_Z019CYX25E8C8297_v341_power_menu_v18_1_blueEncrypt_3_xyll.bin.b64",
+      "url_raw": "https://raw.githubusercontent.com/lzc26833121-lab/tft-tester-db/main/firmware/TFT_Z019CYX25E8C8297_v341_power_menu_v18_1_blueEncrypt_3_xyll.bin.b64",
+      "verdict": "GREEN",
+      "functional_verdict": "YELLOW",
+      "conclusion": "Validator实测：刷入GREEN / 功能YELLOW；用户2026-12-18实车刷入成功，当前车上即此包",
+      "source": "xyll（用户提供的二级菜单固件包）",
+      "notes": "主页浮窗二级菜单+电压电流功率面板；音乐界面为原版。已知缺点：长按呼出菜单取代原厂主页长按切音乐/导航，菜单打开时挂断变三步。回滚用原厂TFT v341或v5累积版，分趟刷。"
     }
   ]
 }
