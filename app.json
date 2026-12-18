@@ -1,7 +1,7 @@
 {
-  "version_code": 30,
-  "version_name": "30.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v30.apk.b64",
-  "sha256": "3d46e2ceb5b9d9e2fd982302a6012d97f486cfe9649a56b108fc524237c3054d",
-  "notes": "v30蓝牙层换成MIT开源NinebotDebug原版实现（VehicleBleClient/NinebotEncryption2/EncryptedNotificationBuffer/PairingKeyStore，保留MIT声明，解速/灯效/诊断等无关功能已剥离）：连接后自动识别、认证/临时配对、DIS/TFT刷入走原版通道。界面/卡密/校验/固件库不变。"
+  "version_code": 31,
+  "version_name": "31.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v31.apk.b64",
+  "sha256": "e4ca3230eac6f496f31b47b23c16dce23be9968ab2dcb17045bc73fa61458a06",
+  "notes": "v31大更新：新增透明主题工坊。选图、拖动裁剪缩放、底板透明度/文字亮度、仪表模拟预览、生成预览并校验、导出独立LZPI。基线识别FZ Mix 2025 v341/power_menu；透明可刷包依赖未搬入的overlay/布局代码且目标为24款Mz MIX，布局不匹配拒绝生成/刷入，避免写坏GIF区。流程参考MIT开源NinebotDebug，保留声明，未搬主题图/叠加层/固件assets，解速不碰。"
 }
