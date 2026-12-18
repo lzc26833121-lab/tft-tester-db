@@ -1,26 +1,26 @@
 {
-  "version_code": 321,
-  "version_name": "32.1",
-  "notes": "v32.1 小更新：修透明主题工坊选图后预览全黑（裁剪缩放整数除法把大图比例算成0）。",
-  "sha256": "8a330bd65c1c9956702860b30c63ec7dabc6fa1b54eb41485c7f58eb6173c429",
+  "version_code": 322,
+  "version_name": "32.2",
+  "notes": "v32.2 小更新：修透明主题包生成失败（反编译残留空方法），换已有LZO实现，离线自测通过。",
+  "sha256": "73c9b96bfee4ecb1ff3f72ef3367e1ca96626ac3d29a70ca69a2de512df8a307",
   "size": 1554071,
   "parts": [
     {
-      "name": "tft-tester-v32.1.apk.part01.b64",
+      "name": "tft-tester-v32.2.apk.part01.b64",
       "size": 1048576,
-      "sha256": "4268b9c9814ea5bba75da733a7df8de4b6d681ac2ed01c4db603aade91531669"
+      "sha256": "3208540037cb19ae3d88e0720547753e4d2370b8dd1fe6783c812fcffaa76525"
     },
     {
-      "name": "tft-tester-v32.1.apk.part02.b64",
+      "name": "tft-tester-v32.2.apk.part02.b64",
       "size": 505495,
-      "sha256": "c8fff037ed240d89039613bf38aef3905d7f64e8af031780bcdef627017e9125"
+      "sha256": "156ea231f87328e3360303fbdea37e2523fed034c5e2a09a7117150524745c02"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.1.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.2.apk.b64",
   "patch": {
-    "from_version": 32,
-    "name": "tft-tester-v32-to-v32.1.patch.b64",
+    "from_version": 32.1,
+    "name": "tft-tester-v32.1-to-v32.2.patch.b64",
     "size": 162035,
-    "sha256": "a153e4c8ade02740c73a68fecf9ea6ff76c2d853677bbbe90360a0456b3e0e97"
+    "sha256": "63885e46ce2e4488057fa3ad05f4f0c0f572104f351dd6494225cc491d1da869"
   }
 }
