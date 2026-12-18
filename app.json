@@ -1,10 +1,16 @@
 {
-  "version_code": 23,
-  "version_name": "23.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v23.apk.b64",
-  "sha256": "c6d5f3778f4b26c03fc50de7f72a6287668e7199e28e91cb12cb0cd96c034db8",
-  "notes": "v23：修复识别无响应：连接后先协商MTU再识别（识别响应50字节超过默认MTU载荷）；无需系统蓝牙配对；日志补齐每步状态码。署名充田科技 · 飞库工作室 · 邇abc。",
+  "version_code": 24,
+  "version_name": "24.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v24.apk.b64",
+  "sha256": "f95ee0d999e9597a32d390b8f30f599bb3a6c6234813edd3332704080092e877",
+  "notes": "v24：识别无响应深挖：帧格式/加密与参考协议逐字节一致，改传输层——补Android13+通知新回调（防OEM不转发旧回调）、识别包带响应写与无响应写交替重试3次、CCCD后延迟300ms再握手；日志加发送帧hex、广播名脱敏、GATT清单、通知hex。署名充田科技 · 飞库工作室 · 邇abc。",
   "changelog": [
+    {
+      "version_code": 24,
+      "version_name": "24.0",
+      "date": "2026-12-18",
+      "notes": "v24：识别无响应深挖：帧格式/加密与参考协议逐字节一致，改传输层——补Android13+通知新回调（防OEM不转发旧回调）、识别包带响应写与无响应写交替重试3次、CCCD后延迟300ms再握手；日志加发送帧hex、广播名脱敏、GATT清单、通知hex。署名充田科技 · 飞库工作室 · 邇abc。"
+    },
     {
       "version_code": 23,
       "version_name": "23.0",
