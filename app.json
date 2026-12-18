@@ -1,7 +1,7 @@
 {
-  "version_code": 29,
-  "version_name": "29.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v29.apk.b64",
-  "sha256": "707df598c700decb1fd0729d03ff3bc8a3c4f735af1cc0751ec62f6631e51c78",
-  "notes": "v29独立审计：Encryption2/掩码偏移/计数器/targetSdk34/权限/回调注册与九号调试一致；真实差异是写入接口——参考全程旧接口setWriteType+setValue+writeCharacteristic，v28新重载判断错误，本版改回旧接口。日志加setCharacteristicNotification返回值与线程；识别包2.5秒零通知自动重发同一帧一次做CCCD传播诊断。"
+  "version_code": 30,
+  "version_name": "30.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v30.apk.b64",
+  "sha256": "3d46e2ceb5b9d9e2fd982302a6012d97f486cfe9649a56b108fc524237c3054d",
+  "notes": "v30蓝牙层换成MIT开源NinebotDebug原版实现（VehicleBleClient/NinebotEncryption2/EncryptedNotificationBuffer/PairingKeyStore，保留MIT声明，解速/灯效/诊断等无关功能已剥离）：连接后自动识别、认证/临时配对、DIS/TFT刷入走原版通道。界面/卡密/校验/固件库不变。"
 }
