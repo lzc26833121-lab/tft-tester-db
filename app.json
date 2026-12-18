@@ -1,10 +1,16 @@
 {
-  "version_code": 27,
-  "version_name": "27.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v27.apk.b64",
-  "sha256": "299226ecd320220a82d238326e2aa4e618fa7667d6e19f5bfdba61ec2a7f4364",
-  "notes": "v27：纯参考对照版：通知回调只留旧重载、connectGatt autoConnect=false/transport=LE/phy默认、去掉连接优先级与PHY提升、扫描改LOW_LATENCY设置，与九号调试逐项对齐。署名充田科技 · 飞库工作室 · 邇abc。",
+  "version_code": 28,
+  "version_name": "28.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v28.apk.b64",
+  "sha256": "f9fb560d08859ef2fa937dd0627035b5226cbd0725ce6f8968227957f55e1e3d",
+  "notes": "v28：查九号调试源码真实调用链：派生输入就是trim后的扫描广播名（非MAC/原始字节），Encryption2构造与我们逐行一致；连接前无其他包，setCharacteristicNotification后写CCCD、回调后才发precomm，与我们一致。真正差异是写入接口：参考在Android13+用新版writeCharacteristic重载，v26/v27误改旧版接口，本版改回；服务选择改getService(Nordic)原样；广播名trim；日志加派生输入长度与哈希前8位脱敏。署名充田科技 · 飞库工作室 · 邇abc。",
   "changelog": [
+    {
+      "version_code": 28,
+      "version_name": "28.0",
+      "date": "2026-12-18",
+      "notes": "v28：查九号调试源码真实调用链：派生输入就是trim后的扫描广播名（非MAC/原始字节），Encryption2构造与我们逐行一致；连接前无其他包，setCharacteristicNotification后写CCCD、回调后才发precomm，与我们一致。真正差异是写入接口：参考在Android13+用新版writeCharacteristic重载，v26/v27误改旧版接口，本版改回；服务选择改getService(Nordic)原样；广播名trim；日志加派生输入长度与哈希前8位脱敏。署名充田科技 · 飞库工作室 · 邇abc。"
+    },
     {
       "version_code": 27,
       "version_name": "27.0",
