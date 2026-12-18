@@ -1,10 +1,16 @@
 {
-  "version_code": 26,
-  "version_name": "26.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v26.apk.b64",
-  "sha256": "00669f2cc9f435bf3b06f2c0e534cc8daa0cbfa78b982a4c442eda049b899294",
-  "notes": "v26：识别无响应逐项对齐九号调试传输层：帧/掩码派生（广播名14位补零）/初始密钥常量/帧校验离线向量验证无误；改回旧版GATT写入与描述符接口、只启用Nordic通知、识别包单次无响应写、不再双通道探活与额外延迟。署名充田科技 · 飞库工作室 · 邇abc。",
+  "version_code": 27,
+  "version_name": "27.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v27.apk.b64",
+  "sha256": "299226ecd320220a82d238326e2aa4e618fa7667d6e19f5bfdba61ec2a7f4364",
+  "notes": "v27：纯参考对照版：通知回调只留旧重载、connectGatt autoConnect=false/transport=LE/phy默认、去掉连接优先级与PHY提升、扫描改LOW_LATENCY设置，与九号调试逐项对齐。署名充田科技 · 飞库工作室 · 邇abc。",
   "changelog": [
+    {
+      "version_code": 27,
+      "version_name": "27.0",
+      "date": "2026-12-18",
+      "notes": "v27：纯参考对照版：通知回调只留旧重载、connectGatt autoConnect=false/transport=LE/phy默认、去掉连接优先级与PHY提升、扫描改LOW_LATENCY设置，与九号调试逐项对齐。署名充田科技 · 飞库工作室 · 邇abc。"
+    },
     {
       "version_code": 26,
       "version_name": "26.0",
