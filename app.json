@@ -1,26 +1,26 @@
 {
-  "version_code": 320,
-  "version_name": "32",
-  "notes": "v32 大更新：透明主题玻璃布局完整整合，预览与上车一致；关于署名；开源协议五连点标题。",
-  "sha256": "25aba4eabd9374a38c35c14c126bdb5e60288d9c3a41279c4bd89de129417c38",
+  "version_code": 321,
+  "version_name": "32.1",
+  "notes": "v32.1 小更新：修透明主题工坊选图后预览全黑（裁剪缩放整数除法把大图比例算成0）。",
+  "sha256": "8a330bd65c1c9956702860b30c63ec7dabc6fa1b54eb41485c7f58eb6173c429",
   "size": 1554071,
   "parts": [
     {
-      "name": "tft-tester-v32.apk.part01.b64",
+      "name": "tft-tester-v32.1.apk.part01.b64",
       "size": 1048576,
-      "sha256": "58e546b4a46440ca366be83d814d77ad2aed302b16a104c624086cac93a90f7a"
+      "sha256": "4268b9c9814ea5bba75da733a7df8de4b6d681ac2ed01c4db603aade91531669"
     },
     {
-      "name": "tft-tester-v32.apk.part02.b64",
+      "name": "tft-tester-v32.1.apk.part02.b64",
       "size": 505495,
-      "sha256": "779bd452bfcad813746be7fd6739e2c6dcdbf72692a6d1f4b7b464c7eaad1ccf"
+      "sha256": "c8fff037ed240d89039613bf38aef3905d7f64e8af031780bcdef627017e9125"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.1.apk.b64",
   "patch": {
-    "from_version": 31.2,
-    "name": "tft-tester-v31.2-to-v32.patch.b64",
-    "size": 327744,
-    "sha256": "7a5301236abfd204c01aefcf6e3733b547837a8ad85a08ea27bcf792aa5ad470"
+    "from_version": 32,
+    "name": "tft-tester-v32-to-v32.1.patch.b64",
+    "size": 162035,
+    "sha256": "a153e4c8ade02740c73a68fecf9ea6ff76c2d853677bbbe90360a0456b3e0e97"
   }
 }
