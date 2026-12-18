@@ -1,26 +1,26 @@
 {
-  "version_code": 312,
-  "version_name": "31.2",
-  "notes": "小更新：修工坊难滑动，预览默认不抢手势、点拖动裁剪才调构图；开通Mz24主题包刷入，二次提醒不硬拦，回滚分趟，目标Mz24 v341同TFT板。",
-  "sha256": "f2dba8d0cd1787a442e8a3c6a7425a6e5750d43b04caeaf992543c5847674d58",
-  "size": 1361480,
+  "version_code": 320,
+  "version_name": "32",
+  "notes": "v32 大更新：透明主题玻璃布局完整整合，预览与上车一致；关于署名；开源协议五连点标题。",
+  "sha256": "25aba4eabd9374a38c35c14c126bdb5e60288d9c3a41279c4bd89de129417c38",
+  "size": 1554071,
   "parts": [
     {
-      "name": "tft-tester-v31.2.apk.part01.b64",
+      "name": "tft-tester-v32.apk.part01.b64",
       "size": 1048576,
-      "sha256": "67d0c548a5354f875fe1074e83fe1edb506055ed0ffe19dd8996d2739378f885"
+      "sha256": "58e546b4a46440ca366be83d814d77ad2aed302b16a104c624086cac93a90f7a"
     },
     {
-      "name": "tft-tester-v31.2.apk.part02.b64",
-      "size": 312904,
-      "sha256": "fd3f4fbcbeb4d82c47535dc7582f855d7fa410b07dcc1b1e22c4ebb3ae8ab472"
+      "name": "tft-tester-v32.apk.part02.b64",
+      "size": 505495,
+      "sha256": "779bd452bfcad813746be7fd6739e2c6dcdbf72692a6d1f4b7b464c7eaad1ccf"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v31.2.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.apk.b64",
   "patch": {
-    "from_version": 31.1,
-    "name": "tft-tester-v31.1-to-v31.2.patch.b64",
-    "size": 135109,
-    "sha256": "60fcafc2acbb694c5755f66043bbe5dd1ad6220dbf17ea7ec6339c1b339cdb57"
+    "from_version": 31.2,
+    "name": "tft-tester-v31.2-to-v32.patch.b64",
+    "size": 327744,
+    "sha256": "7a5301236abfd204c01aefcf6e3733b547837a8ad85a08ea27bcf792aa5ad470"
   }
 }
