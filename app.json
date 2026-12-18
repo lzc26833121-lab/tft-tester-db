@@ -1,10 +1,15 @@
 {
-  "version_code": 21,
-  "version_name": "21.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v21.apk.b64",
-  "sha256": "f1dae4a314783e9abefadd8eae1918493861dbdec0c33c779c2e7d38e01a4cec",
-  "notes": "v21：卡密模拟联网校验转圈约4秒（校验卡密/绑定状态/核销名单三阶段），显示校验完成界面约1秒后自动进入首页，不用手动点。署名充田科技 · 飞库工作室 · 邇abc。",
+  "version_code": 22,
+  "version_name": "22.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v22.apk.b64",
+  "sha256": "2a9af782306bd06efd565fc063f438c8e6b3a28c681b44fd91174c8e272f7f51",
+  "notes": "v22：修复实车连接响应超时：识别后不再重复发握手，单次握手直达认证/配对；蓝牙先发现服务写通知描述符、认证后再协商MTU，描述符延迟重试5次记录状态码。更新源多镜像取最高版本，取消每次检查清缓存。署名充田科技 · 飞库工作室 · 邇abc。",
   "changelog": [
+    {
+      "version_code": 22,
+      "date": "2026-12-18",
+      "notes": "v22：修复实车连接响应超时：识别后不再重复发握手，单次握手直达认证/配对；蓝牙先发现服务写通知描述符、认证后再协商MTU，描述符延迟重试5次记录状态码。更新源多镜像取最高版本，取消每次检查清缓存。署名充田科技 · 飞库工作室 · 邇abc。"
+    },
     {
       "version_code": 21,
       "date": "2026-12-18",
