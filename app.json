@@ -1,26 +1,26 @@
 {
-  "version_code": 323,
-  "version_name": "32.3",
-  "notes": "v32.3 小更新：修更新检测（当前版本写死、版本比较双路归一、多镜像取最高版防缓存）。",
-  "sha256": "b10a416d13d01beeb112dd27b41614667871c1991ea094041508eb0d6cbddb98",
+  "version_code": 324,
+  "version_name": "32.4",
+  "notes": "v32.4 小更新：修校验主题包闪退（预览图提取空壳）、diff列表上限、玻璃主题包识别。",
+  "sha256": "d5dd02fcc7c89416cbb28ab8d4f06a08514e3e1e552e4e76b28c575fe73d99a3",
   "size": 1554071,
   "parts": [
     {
-      "name": "tft-tester-v32.3.apk.part01.b64",
+      "name": "tft-tester-v32.4.apk.part01.b64",
       "size": 1048576,
-      "sha256": "7796bdbb5bd3aeab785615d931df05cabc958e1b0546e15923be681d35f88a4f"
+      "sha256": "62b6e68cd1100cf92129bf9da6d829cfa85108358a0bad5318e0b1cf6b12743a"
     },
     {
-      "name": "tft-tester-v32.3.apk.part02.b64",
+      "name": "tft-tester-v32.4.apk.part02.b64",
       "size": 505495,
-      "sha256": "97d4481541aba8c91a9b717d8eb557135c83f6a1f6d9eb6e2e22c989e1a7206d"
+      "sha256": "49d7f8b0bf2922bac5fab14652a0b6c2f14004cf341e69134e278a99197cb6ef"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.3.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.4.apk.b64",
   "patch": {
-    "from_version": 32.2,
-    "name": "tft-tester-v32.2-to-v32.3.patch.b64",
+    "from_version": 32.3,
+    "name": "tft-tester-v32.3-to-v32.4.patch.b64",
     "size": 162035,
-    "sha256": "5cc5da4e0f4c5118ba7ff45cd5f64c0750b70689c60b3292fe7e91e8049679e1"
+    "sha256": "d0dd7c90c7de51cd093aebb20e6fa9e3a4cb19ec45cdbe17f6c443907a49b858"
   }
 }
