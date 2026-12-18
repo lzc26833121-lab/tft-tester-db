@@ -1,10 +1,16 @@
 {
-  "version_code": 24,
-  "version_name": "24.0",
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v24.apk.b64",
-  "sha256": "f95ee0d999e9597a32d390b8f30f599bb3a6c6234813edd3332704080092e877",
-  "notes": "v24：识别无响应深挖：帧格式/加密与参考协议逐字节一致，改传输层——补Android13+通知新回调（防OEM不转发旧回调）、识别包带响应写与无响应写交替重试3次、CCCD后延迟300ms再握手；日志加发送帧hex、广播名脱敏、GATT清单、通知hex。署名充田科技 · 飞库工作室 · 邇abc。",
+  "version_code": 25,
+  "version_name": "25.0",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v25.apk.b64",
+  "sha256": "ee71b5cfeca124f022abc95b43626ca2c8059c30e33970b9ef7b9f13b5ee2b47",
+  "notes": "v25：车辆有两个6e400001开头的GATT服务实例（Nordic UART 0002/0003与Ninebot服务0002-0006），旧版getService只绑定一个实例，选错则识别包写入成功也无响应。本版枚举全部实例（日志打全UUID+实例号）、启用全部通知特征、识别包逐通道试发，哪个通道回包锁定哪个继续认证/刷入。署名充田科技 · 飞库工作室 · 邇abc。",
   "changelog": [
+    {
+      "version_code": 25,
+      "version_name": "25.0",
+      "date": "2026-12-18",
+      "notes": "v25：车辆有两个6e400001开头的GATT服务实例（Nordic UART 0002/0003与Ninebot服务0002-0006），旧版getService只绑定一个实例，选错则识别包写入成功也无响应。本版枚举全部实例（日志打全UUID+实例号）、启用全部通知特征、识别包逐通道试发，哪个通道回包锁定哪个继续认证/刷入。署名充田科技 · 飞库工作室 · 邇abc。"
+    },
     {
       "version_code": 24,
       "version_name": "24.0",
