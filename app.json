@@ -1,26 +1,26 @@
 {
-  "version_code": 334,
-  "version_name": "33.4",
-  "notes": "小更新：修固件界面预览与实车不符——状态栏按实车顺序用包内真实图标（ABS槽空、TCS ON、多媒体蓝牙、位置灯、信号、定位、天气、温度），删拉伸的顶部POWER小图与重复面板、删红框；玻璃预览按玻璃布局，原厂不再画右屏车速。",
-  "sha256": "5f56f10627d6cdd3057590400a7c7c58a5ed9bc589c0da8b4fde01829d8f1baf",
+  "version_code": 335,
+  "version_name": "33.5",
+  "notes": "小更新：界面预览按包类型重画——原厂/power_menu包按实车STATUS分栏布局，玻璃包按全屏底图+顶部状态栏+底部POWER/RANGE/V/A面板。",
+  "sha256": "3222e2fc02ebd52ab5a8ee61934847019e20b03a49728332e5e2c86cd62146b9",
   "size": 1640164,
   "parts": [
     {
-      "name": "tft-tester-v33.4.apk.part01.b64",
+      "name": "tft-tester-v33.5.apk.part01.b64",
       "size": 1048576,
-      "sha256": "e8f4702a3fd80ae4c935f005232671576e08c46ee758bc9b3b77d0c51c97309d"
+      "sha256": "2711faeedbaa271c4f4428eba196cd3f45147aa288039c73b3dbb984be38fb07"
     },
     {
-      "name": "tft-tester-v33.4.apk.part02.b64",
+      "name": "tft-tester-v33.5.apk.part02.b64",
       "size": 591588,
-      "sha256": "f14157b0d3045559ebd7c19190d15d09ae8c53b6e3a92c13366231c47dc6d875"
+      "sha256": "150ae6d40af34eb8da1e5e0f0f78cced182fdb336cdc160026bcacdceda07cd4"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v33.4.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v33.5.apk.b64",
   "patch": {
-    "from_version": 33.3,
-    "name": "tft-tester-v33.3-to-v33.4.patch.b64",
+    "from_version": 33.4,
+    "name": "tft-tester-v33.4-to-v33.5.patch.b64",
     "size": 171174,
-    "sha256": "5b80bbe457402d0950c4b22392831f281cf02beeb766650f0fdadf171e018c92"
+    "sha256": "cd221f1530563beb5584fd13e9d65827ac7c89ea952bd773922c3902e5d4c83c"
   }
 }
