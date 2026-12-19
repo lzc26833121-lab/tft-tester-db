@@ -1,26 +1,26 @@
 {
-  "version_code": 331,
-  "version_name": "33.1",
-  "notes": "小更新：透明主题工坊选择基线改名选择其他底包，与合并二级菜单开关合并为一个入口；选power_menu自动合并，选原厂无二级菜单。",
-  "sha256": "fd9de025d829fdbf7dab3c97f67a38989828f61f63be41dbd45468928a51c9ef",
-  "size": 1636068,
+  "version_code": 332,
+  "version_name": "33.2",
+  "notes": "小更新：工坊切换图标预览顶部同步；新增快换壁纸免刷固件换左屏图（含电压修正/恢复默认图）。",
+  "sha256": "efa3f762f8dbc3881f9c80c1ffbebf69dbadf72cb17ed71eb1b47cddc63b74c2",
+  "size": 1640164,
   "parts": [
     {
-      "name": "tft-tester-v33.1.apk.part01.b64",
+      "name": "tft-tester-v33.2.apk.part01.b64",
       "size": 1048576,
-      "sha256": "ac05921ed5bc2c2da0a76804b33a3e5aa0f3d59da0daac15549ca10bf5e05016"
+      "sha256": "f839710d58dade70dea71f9f98243cfd34d38b662a98b6ae39b0e8c57c413969"
     },
     {
-      "name": "tft-tester-v33.1.apk.part02.b64",
-      "size": 587492,
-      "sha256": "9f972c6312a2b89977332dfe0eb146c4208784573c3594b7924ea67d4a18c8b7"
+      "name": "tft-tester-v33.2.apk.part02.b64",
+      "size": 591588,
+      "sha256": "ac2a7ae7042b0ec86764e338580221a2309b06f37beb620a6ce44c219e93a99a"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v33.1.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v33.2.apk.b64",
   "patch": {
-    "from_version": 33,
-    "name": "tft-tester-v33-to-v33.1.patch.b64",
-    "size": 167078,
-    "sha256": "495db52accd3b3b3419d78fe92d8161aa1f4f3bd39474eab40a6c108899a9764"
+    "from_version": 33.1,
+    "name": "tft-tester-v33.1-to-v33.2.patch.b64",
+    "size": 171174,
+    "sha256": "5a82da9f036fb17abfead11f0039dcf9f92a11a5b0ce3504bb5165448a76dfb8"
   }
 }
