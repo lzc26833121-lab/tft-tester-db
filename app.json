@@ -1,26 +1,26 @@
 {
-  "version_code": 325,
-  "version_name": "32.5",
-  "notes": "v32.5 小更新：透明主题工坊新增合并二级菜单开关（玻璃主页+原样power_menu，功率面板不启用）。",
-  "sha256": "3494f9bae69acd84d9e85ae57f0b512d60fb5a03a516a319468ee79a7320b80d",
-  "size": 1554071,
+  "version_code": 326,
+  "version_name": "32.6",
+  "notes": "小更新：修选择玻璃主题固件刷入闪退——恢复蓝牙扫描、设备图标、固件库选择三处反编译空壳；预览GIF解码加固；玻璃主题包按内容识别。",
+  "sha256": "ee94bf5b9d0a1c74e0f380ea145ca2b8fc60aa0eee786b7f6321e7b87b824a28",
+  "size": 1558167,
   "parts": [
     {
-      "name": "tft-tester-v32.5.apk.part01.b64",
+      "name": "tft-tester-v32.6.apk.part01.b64",
       "size": 1048576,
-      "sha256": "266f0988228cd94e6fc87f6e90b99dfd34806b77e7db9da8602647bdb1e75862"
+      "sha256": "ca23fa988f7594338d3e66afa772545425a87d125513a4fa863c3ab258a72ab1"
     },
     {
-      "name": "tft-tester-v32.5.apk.part02.b64",
-      "size": 505495,
-      "sha256": "ef2acc916575cfb97111bbff24d35fc2368ae4253ac02893ed06bfb6bbc48ea6"
+      "name": "tft-tester-v32.6.apk.part02.b64",
+      "size": 509591,
+      "sha256": "7c7fd465b93c4039cf4d0c4d2856797b18212d8d0c4f9954db0a9bf44bbb271c"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.5.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.6.apk.b64",
   "patch": {
-    "from_version": 32.4,
-    "name": "tft-tester-v32.4-to-v32.5.patch.b64",
-    "size": 162035,
-    "sha256": "f1c24451cdcdf5d2c868bc2735551491109f22d54bdd229730f0edc011d78520"
+    "from_version": 32.5,
+    "name": "tft-tester-v32.5-to-v32.6.patch.b64",
+    "size": 166131,
+    "sha256": "ebe0322437be5936fbd0cc589038b1855b045820501cfa5aebd55a7be1c99373"
   }
 }
