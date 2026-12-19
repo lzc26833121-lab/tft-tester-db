@@ -1,26 +1,26 @@
 {
-  "version_code": 328,
-  "version_name": "32.8",
-  "notes": "v32.8 数据同步：玻璃主题包FZ Mix 2025实车刷入成功，规则库v15",
-  "sha256": "2776858a5b0cc840770f86717d2aedc282aee80ba9e98d222bea7533e2a5b7c3",
-  "size": 1558167,
+  "version_code": 329,
+  "version_name": "32.9",
+  "notes": "小更新：透明主题工坊新增底包选项原厂图标版v4（蓝牙蓝）；导出/刷入生成前灰色不可点，生成成功后刷入蓝色可点。",
+  "sha256": "c49a99c466d0dfab5510955946944be7a6d9e1dd560746acde7bc96f9a52d683",
+  "size": 1636068,
   "parts": [
     {
-      "name": "tft-tester-v32.8.apk.part01.b64",
+      "name": "tft-tester-v32.9.apk.part01.b64",
       "size": 1048576,
-      "sha256": "830f75681c3878cc03b11a8e9bc67b7ca0c38aa01abf6795c02ddd5d224260ba"
+      "sha256": "eb09246f73ce113908bfbb35b271d4c7de951db58a085cba3d1a23b4b8ff09f1"
     },
     {
-      "name": "tft-tester-v32.8.apk.part02.b64",
-      "size": 509591,
-      "sha256": "3d583de6f0c08b925ad7db92d702529105a21f396634e4106956c5ffb78d721c"
+      "name": "tft-tester-v32.9.apk.part02.b64",
+      "size": 587492,
+      "sha256": "a9a1d6df1557a29f27c83478f1d89d32145a8c0678836914cc051b6b5b3315f7"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.8.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.9.apk.b64",
   "patch": {
-    "from_version": 32.7,
-    "name": "tft-tester-v32.7-to-v32.8.patch.b64",
-    "size": 166131,
-    "sha256": "075a935a3da2ddb781c0b3c48358030c2044090cc3407e52f96f9f6eb5d2280e"
+    "from_version": 32.8,
+    "name": "tft-tester-v32.8-to-v32.9.patch.b64",
+    "size": 244074,
+    "sha256": "700d1aaa4f17d79b23ec602f9cac2de56a172c7c18c2464c3e5fc3b0edab8ad2"
   }
 }
