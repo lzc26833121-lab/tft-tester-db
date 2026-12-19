@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "db_version": 14,
-  "updated_at": "2026-12-18",
+  "db_version": 15,
+  "updated_at": "2026-12-19",
   "verified_append_limit": 13312,
   "verified_append_note": "power_menu v18.1 (+13312B) confirmed flashed on same model FZ Mix 2025, user confirmed 2026-12-16",
   "gif": {
@@ -21,7 +21,7 @@
       "total_cs": 168
     },
     "custom_gif_rejected": true,
-    "lesson": "自定义GIF结构与原厂\/作者版有差异即被设备拒绝(v6\/v8\/v10-v14全拒);v9只改原厂GIF一字节通过,说明设备不查GIF内容字节、查结构类特征;v14帧数\/时长\/comment填充对齐作者版仍被拒,剩余差异:像素\/色表内容、帧矩形、单帧数据量、comment长度(作者35751B vs v14 32854B),确切校验算法未破解"
+    "lesson": "自定义GIF结构与原厂/作者版有差异即被设备拒绝(v6/v8/v10-v14全拒);v9只改原厂GIF一字节通过,说明设备不查GIF内容字节、查结构类特征;v14帧数/时长/comment填充对齐作者版仍被拒,剩余差异:像素/色表内容、帧矩形、单帧数据量、comment长度(作者35751B vs v14 32854B),确切校验算法未破解"
   },
   "known_good": {
     "dc51869e4226203d70a3208813df5056e4be0446ae10613c0de90496fffd5802": {
@@ -132,13 +132,13 @@
     },
     {
       "case": "Mz MIX 2024 DIS刷FZ Mix 2025",
-      "result": "packet0 status=7被拒，DIS板不同（SN 2TDA≠0WDA）",
+      "result": "packet0 status=7被拒，DIS板不同（SN 2TDA≠0WDD）",
       "step": 0,
       "date": "2026-12-04"
     },
     {
       "case": "F2z 110 Max DIS(2401)刷FZ Mix 2025",
-      "result": "刷入成功100%，显示56km\/h，解除25显示上限",
+      "result": "刷入成功100%，显示56km/h，解除25显示上限",
       "step": 0,
       "date": "2026-12-08"
     },
@@ -153,9 +153,21 @@
       "result": "待刷，单独一趟，配NinebotDebug v2.8.4灯效设置",
       "step": 0,
       "date": "2026-12-14"
+    },
+    {
+      "case": "玻璃主题包刷Mz MIX 2024",
+      "result": "实车刷入成功，蓝牙名0WDD开头",
+      "step": 0,
+      "date": "2026-12-19"
+    },
+    {
+      "case": "玻璃主题包刷FZ Mix 2025",
+      "result": "实车刷入成功，同TFT板v341",
+      "step": 0,
+      "date": "2026-12-19"
     }
   ],
-  "checksum": "7ccee5ecc063120362200ff8cc34656294578634bbb93f329d974742747118b8",
+  "checksum": "88da1d670c0160580e0ffa847c140b5c6315593164e0e8f53987a1e326677e98",
   "card_keys": {
     "hashes": [
       "057118023529fdd3a5e8255b348baf3cb40c28bc32c1e6b2a6b4ec7a4c4dee87",

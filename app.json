@@ -1,26 +1,26 @@
 {
-  "version_code": 327,
-  "version_name": "32.7",
-  "notes": "小更新：数据同步——蓝牙扫描 0WDD 开头标注 Mz MIX 2024、2TDA 开头标注 FZ Mix 2025（仅标注，自动连接仍按完整序列号匹配，NBNavi 不自动连）；玻璃主题包已于2026-12-19在九号 Mz MIX 2024 实车刷入成功，工坊/校验/固件库说明同步标注。",
-  "sha256": "061a7db815961e0cdbb68b2a6460c940be5aab0c58bdc8e96701bbf960bd1e96",
+  "version_code": 328,
+  "version_name": "32.8",
+  "notes": "v32.8 数据同步：玻璃主题包FZ Mix 2025实车刷入成功，规则库v15",
+  "sha256": "2776858a5b0cc840770f86717d2aedc282aee80ba9e98d222bea7533e2a5b7c3",
   "size": 1558167,
   "parts": [
     {
-      "name": "tft-tester-v32.7.apk.part01.b64",
+      "name": "tft-tester-v32.8.apk.part01.b64",
       "size": 1048576,
-      "sha256": "a7276ba61ea296c1e4a95525012aa7385a076e2947f346f221d7e5f25d44b10b"
+      "sha256": "830f75681c3878cc03b11a8e9bc67b7ca0c38aa01abf6795c02ddd5d224260ba"
     },
     {
-      "name": "tft-tester-v32.7.apk.part02.b64",
+      "name": "tft-tester-v32.8.apk.part02.b64",
       "size": 509591,
-      "sha256": "3d6da423e194b25a7a06e25c156467ef7ed5cf513dcb718cd9bea70e3e447b70"
+      "sha256": "3d583de6f0c08b925ad7db92d702529105a21f396634e4106956c5ffb78d721c"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.7.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.8.apk.b64",
   "patch": {
-    "from_version": 32.6,
-    "name": "tft-tester-v32.6-to-v32.7.patch.b64",
+    "from_version": 32.7,
+    "name": "tft-tester-v32.7-to-v32.8.patch.b64",
     "size": 166131,
-    "sha256": "30e0f67e67ad240f775989718b36083a3b91fd9469fc5ace83008bc6d38fbb96"
+    "sha256": "075a935a3da2ddb781c0b3c48358030c2044090cc3407e52f96f9f6eb5d2280e"
   }
 }
