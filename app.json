@@ -1,26 +1,26 @@
 {
-  "version_code": 329,
-  "version_name": "32.9",
-  "notes": "小更新：透明主题工坊新增底包选项原厂图标版v4（蓝牙蓝）；导出/刷入生成前灰色不可点，生成成功后刷入蓝色可点。",
-  "sha256": "c49a99c466d0dfab5510955946944be7a6d9e1dd560746acde7bc96f9a52d683",
+  "version_code": 330,
+  "version_name": "33",
+  "notes": "小更新：关于页署名新增软件测试 Axm7419，与辅助开发/发行同排版。",
+  "sha256": "16db27fa6389b41b7c1b4ce01f9b0138ef550527b467e4cca3e9ff6c7c3591d3",
   "size": 1636068,
   "parts": [
     {
-      "name": "tft-tester-v32.9.apk.part01.b64",
+      "name": "tft-tester-v33.apk.part01.b64",
       "size": 1048576,
-      "sha256": "eb09246f73ce113908bfbb35b271d4c7de951db58a085cba3d1a23b4b8ff09f1"
+      "sha256": "2ebbad920549e4ec8946b4f0b311355f4ec2a4fd1fc08f38721cd7ec3dd956e8"
     },
     {
-      "name": "tft-tester-v32.9.apk.part02.b64",
+      "name": "tft-tester-v33.apk.part02.b64",
       "size": 587492,
-      "sha256": "a9a1d6df1557a29f27c83478f1d89d32145a8c0678836914cc051b6b5b3315f7"
+      "sha256": "448187a9abfe435491474ec8ef8084ae4088052175436bbe17c012191a5ff9e5"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.9.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v33.apk.b64",
   "patch": {
-    "from_version": 32.8,
-    "name": "tft-tester-v32.8-to-v32.9.patch.b64",
-    "size": 244074,
-    "sha256": "700d1aaa4f17d79b23ec602f9cac2de56a172c7c18c2464c3e5fc3b0edab8ad2"
+    "from_version": 32.9,
+    "name": "tft-tester-v32.9-to-v33.patch.b64",
+    "size": 167078,
+    "sha256": "2e536cf02c33cb75a1d77d1e0602b05784829550ad9e52c5cbe619b418d36e13"
   }
 }
