@@ -1,26 +1,26 @@
 {
-  "version_code": 326,
-  "version_name": "32.6",
-  "notes": "小更新：修选择玻璃主题固件刷入闪退——恢复蓝牙扫描、设备图标、固件库选择三处反编译空壳；预览GIF解码加固；玻璃主题包按内容识别。",
-  "sha256": "ee94bf5b9d0a1c74e0f380ea145ca2b8fc60aa0eee786b7f6321e7b87b824a28",
+  "version_code": 327,
+  "version_name": "32.7",
+  "notes": "小更新：数据同步——蓝牙扫描 0WDD 开头标注 Mz MIX 2024、2TDA 开头标注 FZ Mix 2025（仅标注，自动连接仍按完整序列号匹配，NBNavi 不自动连）；玻璃主题包已于2026-12-19在九号 Mz MIX 2024 实车刷入成功，工坊/校验/固件库说明同步标注。",
+  "sha256": "061a7db815961e0cdbb68b2a6460c940be5aab0c58bdc8e96701bbf960bd1e96",
   "size": 1558167,
   "parts": [
     {
-      "name": "tft-tester-v32.6.apk.part01.b64",
+      "name": "tft-tester-v32.7.apk.part01.b64",
       "size": 1048576,
-      "sha256": "ca23fa988f7594338d3e66afa772545425a87d125513a4fa863c3ab258a72ab1"
+      "sha256": "a7276ba61ea296c1e4a95525012aa7385a076e2947f346f221d7e5f25d44b10b"
     },
     {
-      "name": "tft-tester-v32.6.apk.part02.b64",
+      "name": "tft-tester-v32.7.apk.part02.b64",
       "size": 509591,
-      "sha256": "7c7fd465b93c4039cf4d0c4d2856797b18212d8d0c4f9954db0a9bf44bbb271c"
+      "sha256": "3d6da423e194b25a7a06e25c156467ef7ed5cf513dcb718cd9bea70e3e447b70"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.6.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v32.7.apk.b64",
   "patch": {
-    "from_version": 32.5,
-    "name": "tft-tester-v32.5-to-v32.6.patch.b64",
+    "from_version": 32.6,
+    "name": "tft-tester-v32.6-to-v32.7.patch.b64",
     "size": 166131,
-    "sha256": "ebe0322437be5936fbd0cc589038b1855b045820501cfa5aebd55a7be1c99373"
+    "sha256": "30e0f67e67ad240f775989718b36083a3b91fd9469fc5ace83008bc6d38fbb96"
   }
 }
