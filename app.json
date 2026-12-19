@@ -1,26 +1,26 @@
 {
-  "version_code": 332,
-  "version_name": "33.2",
-  "notes": "小更新：工坊切换图标预览顶部同步；新增快换壁纸免刷固件换左屏图（含电压修正/恢复默认图）。",
-  "sha256": "efa3f762f8dbc3881f9c80c1ffbebf69dbadf72cb17ed71eb1b47cddc63b74c2",
+  "version_code": 333,
+  "version_name": "33.3",
+  "notes": "小更新：工坊预览顶部去掉ABS对齐实车（CBS无ABS槽位空着）；工坊图片优化——大图多步缩小、轻锐化、调色板最高64色自适应降色，渐变色带减少。",
+  "sha256": "e6d4ef388e4bb64108870f2397087aff3eec271158cf7517a821fb15bc169585",
   "size": 1640164,
   "parts": [
     {
-      "name": "tft-tester-v33.2.apk.part01.b64",
+      "name": "tft-tester-v33.3.apk.part01.b64",
       "size": 1048576,
-      "sha256": "f839710d58dade70dea71f9f98243cfd34d38b662a98b6ae39b0e8c57c413969"
+      "sha256": "16c38b68573fbdeef7c6291000c1b614d247b51d86c642df920adbff6f3f9c9e"
     },
     {
-      "name": "tft-tester-v33.2.apk.part02.b64",
+      "name": "tft-tester-v33.3.apk.part02.b64",
       "size": 591588,
-      "sha256": "ac2a7ae7042b0ec86764e338580221a2309b06f37beb620a6ce44c219e93a99a"
+      "sha256": "4fbfc51637e2fb8cd33356fb8f9d242a0530470c130f74fda88a6ca23f4277c1"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v33.2.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v33.3.apk.b64",
   "patch": {
-    "from_version": 33.1,
-    "name": "tft-tester-v33.1-to-v33.2.patch.b64",
+    "from_version": 33.2,
+    "name": "tft-tester-v33.2-to-v33.3.patch.b64",
     "size": 171174,
-    "sha256": "5a82da9f036fb17abfead11f0039dcf9f92a11a5b0ce3504bb5165448a76dfb8"
+    "sha256": "e6b60c1f0eeaeb085bf4b09a39632d67c96071436baeec70f4459ca9a25e6191"
   }
 }
