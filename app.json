@@ -1,26 +1,26 @@
 {
-  "version_code": 330,
-  "version_name": "33",
-  "notes": "小更新：关于页署名新增软件测试 Axm7419，与辅助开发/发行同排版。",
-  "sha256": "16db27fa6389b41b7c1b4ce01f9b0138ef550527b467e4cca3e9ff6c7c3591d3",
+  "version_code": 331,
+  "version_name": "33.1",
+  "notes": "小更新：透明主题工坊选择基线改名选择其他底包，与合并二级菜单开关合并为一个入口；选power_menu自动合并，选原厂无二级菜单。",
+  "sha256": "fd9de025d829fdbf7dab3c97f67a38989828f61f63be41dbd45468928a51c9ef",
   "size": 1636068,
   "parts": [
     {
-      "name": "tft-tester-v33.apk.part01.b64",
+      "name": "tft-tester-v33.1.apk.part01.b64",
       "size": 1048576,
-      "sha256": "2ebbad920549e4ec8946b4f0b311355f4ec2a4fd1fc08f38721cd7ec3dd956e8"
+      "sha256": "ac05921ed5bc2c2da0a76804b33a3e5aa0f3d59da0daac15549ca10bf5e05016"
     },
     {
-      "name": "tft-tester-v33.apk.part02.b64",
+      "name": "tft-tester-v33.1.apk.part02.b64",
       "size": 587492,
-      "sha256": "448187a9abfe435491474ec8ef8084ae4088052175436bbe17c012191a5ff9e5"
+      "sha256": "9f972c6312a2b89977332dfe0eb146c4208784573c3594b7924ea67d4a18c8b7"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v33.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v33.1.apk.b64",
   "patch": {
-    "from_version": 32.9,
-    "name": "tft-tester-v32.9-to-v33.patch.b64",
+    "from_version": 33,
+    "name": "tft-tester-v33-to-v33.1.patch.b64",
     "size": 167078,
-    "sha256": "2e536cf02c33cb75a1d77d1e0602b05784829550ad9e52c5cbe619b418d36e13"
+    "sha256": "495db52accd3b3b3419d78fe92d8161aa1f4f3bd39474eab40a6c108899a9764"
   }
 }
