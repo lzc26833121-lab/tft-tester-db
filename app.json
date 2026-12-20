@@ -1,26 +1,26 @@
 {
-  "version_code": 336,
-  "version_name": "33.6",
-  "notes": "原厂预览右栏顶部改POWER",
-  "sha256": "ca355172e1c4fe4579f775b8ad053695e54bb54876cc7bba569408d95e2731cb",
-  "size": 1640164,
+  "version_code": 337,
+  "version_name": "33.7",
+  "notes": "预览修正+校验12项+镜像自动/手动选择",
+  "sha256": "285b062d5000d4b236d01588ab2e32776cb5bb8d319928fafdd5974876eb87be",
+  "size": 1644260,
   "parts": [
     {
-      "name": "tft-tester-v33.6.apk.part01.b64",
+      "name": "tft-tester-v33.7.apk.part01.b64",
       "size": 1048576,
-      "sha256": "4d1e91e4120a3fded7674142a4bd6fb1e3ad161b7ac9b71fbbb98af04096b750"
+      "sha256": "181753b9e8e69c3ef93fff6f067ed75e25d53bbb7f91d24f6ea25182b672e7ec"
     },
     {
-      "name": "tft-tester-v33.6.apk.part02.b64",
-      "size": 591588,
-      "sha256": "85c53a437e511e7e7e7f774a41ef3790654477dd15bc1a8617da3eb06d77b54a"
+      "name": "tft-tester-v33.7.apk.part02.b64",
+      "size": 595684,
+      "sha256": "6552e5a1affc32d27c6c0b3002d906fb100c65aff6e10ab51c530f1b901b916b"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v33.6.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v33.7.apk.b64",
   "patch": {
-    "from_version": 33.5,
-    "name": "tft-tester-v33.5-to-v33.6.patch.b64",
-    "size": 171174,
-    "sha256": "43212849355a304794c0e6e64d260d121203deb06f749771580a6ba513948ffb"
+    "from_version": 33.6,
+    "name": "tft-tester-v33.6-to-v33.7.patch.b64",
+    "size": 175270,
+    "sha256": "b256d3033c2d85f18e8aee08b5b0bdfdc4509dd9de27225b29158594e0dc245b"
   }
 }
