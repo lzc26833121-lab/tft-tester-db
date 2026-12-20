@@ -1,26 +1,26 @@
 {
-  "version_code": 337,
-  "version_name": "33.7",
-  "notes": "预览修正+校验12项+镜像自动/手动选择",
-  "sha256": "285b062d5000d4b236d01588ab2e32776cb5bb8d319928fafdd5974876eb87be",
-  "size": 1644260,
+  "version_code": 338,
+  "version_name": "33.8",
+  "notes": "校验扩到13项：新增header采样CRC，修假GREEN实车status=8；GIF/DIS/主题图/明文截断包规则修正；追加代码错址调用拦截。",
+  "sha256": "9cb513b7f03bd4662ed8b72be78a2ec559cbc13d9cb615356afbc72af5408d81",
+  "size": 1648356,
   "parts": [
     {
-      "name": "tft-tester-v33.7.apk.part01.b64",
+      "name": "tft-tester-v33.8.apk.part01.b64",
       "size": 1048576,
-      "sha256": "181753b9e8e69c3ef93fff6f067ed75e25d53bbb7f91d24f6ea25182b672e7ec"
+      "sha256": "5475671e3154da1e74cb1477cb5bd786b863ea29bb668cba3de21bf17c4d68e9"
     },
     {
-      "name": "tft-tester-v33.7.apk.part02.b64",
-      "size": 595684,
-      "sha256": "6552e5a1affc32d27c6c0b3002d906fb100c65aff6e10ab51c530f1b901b916b"
+      "name": "tft-tester-v33.8.apk.part02.b64",
+      "size": 599780,
+      "sha256": "ed5da4b2eaffe7937dddbaa20e7520f41ed1442565aee63c601c57eb7401c832"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v33.7.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v33.8.apk.b64",
   "patch": {
-    "from_version": 33.6,
-    "name": "tft-tester-v33.6-to-v33.7.patch.b64",
-    "size": 175270,
-    "sha256": "b256d3033c2d85f18e8aee08b5b0bdfdc4509dd9de27225b29158594e0dc245b"
+    "from_version": 33.7,
+    "name": "tft-tester-v33.7-to-v33.8.patch.b64",
+    "size": 179366,
+    "sha256": "c64dbe933cc1e6c1105a166906fcd9d4d39d5339747deb58875c067244d79435"
   }
 }
