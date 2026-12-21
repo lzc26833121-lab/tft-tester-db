@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "db_version": 15,
-  "updated_at": "2026-12-19",
+  "db_version": 16,
+  "updated_at": "2026-12-21",
   "verified_append_limit": 13312,
   "verified_append_note": "power_menu v18.1 (+13312B) confirmed flashed on same model FZ Mix 2025, user confirmed 2026-12-16",
   "gif": {
@@ -20,8 +20,8 @@
       "frames": 24,
       "total_cs": 168
     },
-    "custom_gif_rejected": true,
-    "lesson": "自定义GIF结构与原厂/作者版有差异即被设备拒绝(v6/v8/v10-v14全拒);v9只改原厂GIF一字节通过,说明设备不查GIF内容字节、查结构类特征;v14帧数/时长/comment填充对齐作者版仍被拒,剩余差异:像素/色表内容、帧矩形、单帧数据量、comment长度(作者35751B vs v14 32854B),确切校验算法未破解"
+    "custom_gif_rejected": false,
+    "lesson": "更正(2026-12-20):Kamui v6-v14被拒真因是header 0x10采样CRC32未重算(改GIF字节命中采样位),非GIF结构;采样CRC=payload每4096字节首尾采样+尾段CRC32,必须与MD5一并重算,校验器v33.8起第13项必查"
   },
   "known_good": {
     "dc51869e4226203d70a3208813df5056e4be0446ae10613c0de90496fffd5802": {
@@ -32,11 +32,26 @@
         "长按呼出菜单取代原厂主页长按切视图",
         "菜单打开时挂断变三步（功能退化，非刷入风险）"
       ]
+    },
+    "8da4e203e6bf0d1706f941b83af36b84628dce7a449ed72f660eba0ffb370247": {
+      "name": "stock-icon glass v15",
+      "note": "FZ Mix 2025实车刷入成功2026-12-21 21:53,双击菜单/主页/状态栏/音乐页工作,充田九号工具首次应用内自制包刷入成功",
+      "functional_risks": [
+        "RIDE点选跳音乐页(音乐播放时)",
+        "RIDE TIME/MAX/AV/KM无数据",
+        "车辆数据页电压电流--",
+        "底部提示缺字",
+        "切歌唱片GIF变蓝",
+        "以上6bug已诊断,v18为修复候选未刷"
+      ]
     }
   },
   "functional_notes": {
     "50aba2782c81cee0c6407dba98404f42b02e5cfa1660c2db40cf4ad8157c522b": [
       "电压电流面板准确性与F2z 2401 DIS字段适配未验证"
+    ],
+    "36e048ef3c682ee4504a78b62c92ca2415185484267d8dce052cfe2d57026232": [
+      "stock-icon glass v18候选:6bug修复+神威GIF+字库133字+p1壁纸,多AI复审可刷,实车未验证"
     ]
   },
   "history": [
@@ -165,9 +180,45 @@
       "result": "实车刷入成功，同TFT板v341",
       "step": 0,
       "date": "2026-12-19"
+    },
+    {
+      "case": "stock-icon v11",
+      "result": "status=8被拒,header采样CRC未重算",
+      "step": 13,
+      "date": "2026-12-20"
+    },
+    {
+      "case": "stock-icon v12",
+      "result": "勿刷,双击包装调用地址错",
+      "step": 0,
+      "date": "2026-12-20"
+    },
+    {
+      "case": "stock-icon v13",
+      "result": "勿刷,12处地址编码错",
+      "step": 0,
+      "date": "2026-12-20"
+    },
+    {
+      "case": "stock-icon v14",
+      "result": "勿刷,栈对齐风险,v15取代",
+      "step": 0,
+      "date": "2026-12-20"
+    },
+    {
+      "case": "stock-icon v15",
+      "result": "实车刷入成功,双击菜单工作,6功能bug",
+      "step": 0,
+      "date": "2026-12-21"
+    },
+    {
+      "case": "stock-icon v18",
+      "result": "修复候选待验证,单独一趟带回滚",
+      "step": 0,
+      "date": "2026-12-21"
     }
   ],
-  "checksum": "88da1d670c0160580e0ffa847c140b5c6315593164e0e8f53987a1e326677e98",
+  "checksum": "dab6daf487031f826c9302d7ace316ff33498d8ed1a16c0af442aeb78076d6e1",
   "card_keys": {
     "hashes": [
       "057118023529fdd3a5e8255b348baf3cb40c28bc32c1e6b2a6b4ec7a4c4dee87",
