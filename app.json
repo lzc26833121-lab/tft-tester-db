@@ -1,26 +1,26 @@
 {
-  "version_code": 341,
-  "version_name": "34.1",
-  "notes": "v34.1 小更新：修 DIS 校验误报——认 TEA 对齐尾部零填充，带填充 DIS 包不再误报 RED；追加灯效模块给 YELLOW 提醒。",
-  "sha256": "e8a97e132de304144cdbd30178b6faeea35a0d07f02cb6fb4ae3135346a67d5f",
+  "version_code": 342,
+  "version_name": "34.2",
+  "notes": "v34.2 小更新：蓝牙扫描车型识别扩表——按广播名序列号前四位标注车型，新增 F90M 系（N9D*）、NzMIX（0PD*）、VZ MIX 系（06D*），未知前缀显示未知车型+前缀；仅标注，不自动切换固件方案，自动连接仍按完整序列号匹配。",
+  "sha256": "cc9125674c83115bc86a8113e690b4fa6482bc37047e98cfb13870fc0698b3f6",
   "size": 1660644,
   "parts": [
     {
-      "name": "tft-tester-v34.1.apk.part01.b64",
+      "name": "tft-tester-v34.2.apk.part01.b64",
       "size": 1048576,
-      "sha256": "62cf75ed319811392707e530f4903d471ab785bd755b01d129fecadbcb63978f"
+      "sha256": "e081e1ccdf439fe8d86b113ccfe5f3292427a77b3a206ee52f43c19a4f796962"
     },
     {
-      "name": "tft-tester-v34.1.apk.part02.b64",
+      "name": "tft-tester-v34.2.apk.part02.b64",
       "size": 612068,
-      "sha256": "4504363bcbf4605f56846c553ed6f385399e6c22f7898752ccbe7f57cd9db778"
+      "sha256": "107b4f0b5d4ea33a6cacd03c718afd748dd579e29f2cd10e320d3a3dd55967ec"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.1.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.2.apk.b64",
   "patch": {
-    "from_version": 34,
-    "name": "tft-tester-v34-to-v34.1.patch.b64",
+    "from_version": 34.1,
+    "name": "tft-tester-v34.1-to-v34.2.patch.b64",
     "size": 191654,
-    "sha256": "00b4402a8b54637ba4bf35958c0e1dadaf2b828246b987622dfd3fee635a3fa4"
+    "sha256": "dbf333ebcf395ee75d49a2149d5c31c8971431722043d7d3039037ff50601c82"
   }
 }
