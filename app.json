@@ -1,26 +1,26 @@
 {
-  "version_code": 346,
-  "version_name": "34.6",
-  "notes": "v34.6 小更新：修复车型-固件匹配误判（2401 DIS 包不再被说明文字误判为 Mz MIX 2024 v601 包，改为结构化字段+magic 权威判断）；蓝牙设备页改回 v34 样式（其余弹框保持充田自有风格）；救砖按钮文字缩短为「开始救砖（自动配对写入）」并自适应高度。",
-  "sha256": "a480c6aa66b97ed57242564d016d671e67d7b33ee277ffa552eaa82938e765ae",
+  "version_code": 347,
+  "version_name": "34.7",
+  "notes": "v34.7 小更新：蓝牙设备页原样套回 v34 代码，弹窗窗口深色圆角背景恢复，底部关闭栏不再是系统灰栏；关闭按钮、容器、雷达列表与 v34 一致，车型识别/临时模式/手动刷新保留。",
+  "sha256": "26e2388e46aef268f3fe94cc3e91522fdaf2c43deadfee96a261764465b20106",
   "size": 1668836,
   "parts": [
     {
-      "name": "tft-tester-v34.6.apk.part01.b64",
+      "name": "tft-tester-v34.7.apk.part01.b64",
       "size": 1048576,
-      "sha256": "d738d722aa4ce3b09df367274cca2a336eb98d7a50d820584356d0e60ba7d632"
+      "sha256": "366120432c547dc801545ec8aa728e4be4f69d93db00f89cab0eeded96f7761b"
     },
     {
-      "name": "tft-tester-v34.6.apk.part02.b64",
+      "name": "tft-tester-v34.7.apk.part02.b64",
       "size": 620260,
-      "sha256": "dde4f0ecb5f494b62267feb85cf155892ac2d316e9e5706def7a105a14b34558"
+      "sha256": "855ae6a33a218acee2fe237faad638dc65ff7b5581e21c2066e03f5747c69581"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.6.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.7.apk.b64",
   "patch": {
-    "from_version": 34.5,
-    "name": "tft-tester-v34.5-to-v34.6.patch.b64",
+    "from_version": 34.6,
+    "name": "tft-tester-v34.6-to-v34.7.patch.b64",
     "size": 199846,
-    "sha256": "5146271dd35015651b984c1adadefe6ee077dff5054c9609733528ec0d34d1f1"
+    "sha256": "d7fb1262d4b49b6d191f736f7d3ecdd89aab302354ec9f91315f3c326d4ccd3c"
   }
 }
