@@ -1,26 +1,26 @@
 {
-  "version_code": 344,
-  "version_name": "34.4",
-  "notes": "v34.4 小更新：全部弹框换成充田自有风格（深色圆角卡片+过渡动画），短提示改顶部浮层，快换壁纸进度框自有化；确认逻辑不变。救砖停止规则：TFT 救砖可滑动停止+二次确认，DIS 救砖强制拒绝停止必须刷完，普通模式 DIS 停止不变。",
-  "sha256": "985cefee978c80434e73532c511170989ae1c3273e4b0732ff1fea5a4781da6a",
+  "version_code": 345,
+  "version_name": "34.5",
+  "notes": "v34.5 小更新：自动扫车只在进入APP时扫一次，进刷入页不再重复自动扫（手动扫描入口保留）；临时连接模式切换改顶部通知浮层，不再弹窗等确认；已连接过的车旧密钥认证失败时自动切临时连接模式走按配对键重新配对，不再用老密钥重试，临时连接不覆盖预存序列号。",
+  "sha256": "e7ac39fa1dca36b0bb332a67e8b3c132515dee56b1b833b2c123fb862cfb5054",
   "size": 1668836,
   "parts": [
     {
-      "name": "tft-tester-v34.4.apk.part01.b64",
+      "name": "tft-tester-v34.5.apk.part01.b64",
       "size": 1048576,
-      "sha256": "ca503691ba0873c9541aca04809dae1a3ff760626bc543233b810b261bc78a22"
+      "sha256": "8ae161a839c3692d035399fba6b72572abcc86dd2775117841491d60478ff666"
     },
     {
-      "name": "tft-tester-v34.4.apk.part02.b64",
+      "name": "tft-tester-v34.5.apk.part02.b64",
       "size": 620260,
-      "sha256": "ff917eba30a1b280c7a5d422b6e14e6cb06f00e9bbe4a8468b1122a50ae8ad2f"
+      "sha256": "5c49e9545cb239911daaed8ab08f5983076af1b44fa47d4f0b7f12f8af1a4b73"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.4.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.5.apk.b64",
   "patch": {
-    "from_version": 34.3,
-    "name": "tft-tester-v34.3-to-v34.4.patch.b64",
+    "from_version": 34.4,
+    "name": "tft-tester-v34.4-to-v34.5.patch.b64",
     "size": 199846,
-    "sha256": "9c81464b63c860508d355488a98be1e6522d56298003dd3d969ca3c756a5ec73"
+    "sha256": "a7423bbe41aeed12e1e4b3953e68aa2c97aec8aadee3be509482c64d14fc800a"
   }
 }
