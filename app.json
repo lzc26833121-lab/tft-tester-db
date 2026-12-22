@@ -1,26 +1,26 @@
 {
-  "version_code": 345,
-  "version_name": "34.5",
-  "notes": "v34.5 小更新：自动扫车只在进入APP时扫一次，进刷入页不再重复自动扫（手动扫描入口保留）；临时连接模式切换改顶部通知浮层，不再弹窗等确认；已连接过的车旧密钥认证失败时自动切临时连接模式走按配对键重新配对，不再用老密钥重试，临时连接不覆盖预存序列号。",
-  "sha256": "e7ac39fa1dca36b0bb332a67e8b3c132515dee56b1b833b2c123fb862cfb5054",
+  "version_code": 346,
+  "version_name": "34.6",
+  "notes": "v34.6 小更新：修复车型-固件匹配误判（2401 DIS 包不再被说明文字误判为 Mz MIX 2024 v601 包，改为结构化字段+magic 权威判断）；蓝牙设备页改回 v34 样式（其余弹框保持充田自有风格）；救砖按钮文字缩短为「开始救砖（自动配对写入）」并自适应高度。",
+  "sha256": "a480c6aa66b97ed57242564d016d671e67d7b33ee277ffa552eaa82938e765ae",
   "size": 1668836,
   "parts": [
     {
-      "name": "tft-tester-v34.5.apk.part01.b64",
+      "name": "tft-tester-v34.6.apk.part01.b64",
       "size": 1048576,
-      "sha256": "8ae161a839c3692d035399fba6b72572abcc86dd2775117841491d60478ff666"
+      "sha256": "d738d722aa4ce3b09df367274cca2a336eb98d7a50d820584356d0e60ba7d632"
     },
     {
-      "name": "tft-tester-v34.5.apk.part02.b64",
+      "name": "tft-tester-v34.6.apk.part02.b64",
       "size": 620260,
-      "sha256": "5c49e9545cb239911daaed8ab08f5983076af1b44fa47d4f0b7f12f8af1a4b73"
+      "sha256": "dde4f0ecb5f494b62267feb85cf155892ac2d316e9e5706def7a105a14b34558"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.5.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.6.apk.b64",
   "patch": {
-    "from_version": 34.4,
-    "name": "tft-tester-v34.4-to-v34.5.patch.b64",
+    "from_version": 34.5,
+    "name": "tft-tester-v34.5-to-v34.6.patch.b64",
     "size": 199846,
-    "sha256": "a7423bbe41aeed12e1e4b3953e68aa2c97aec8aadee3be509482c64d14fc800a"
+    "sha256": "5146271dd35015651b984c1adadefe6ee077dff5054c9609733528ec0d34d1f1"
   }
 }
