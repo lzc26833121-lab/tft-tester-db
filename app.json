@@ -1,26 +1,26 @@
 {
-  "version_code": 340,
-  "version_name": "34",
-  "notes": "小更新：修快换壁纸探针误判——发送前自动探针识别氮气条变体（MZPH无氮气条/MZPG有氮气条，哪个回OK按哪种几何渲染），回帧严格匹配、不匹配原厂回帧忽略等超时再试另一变体，探针超时不断开；探针失败报错写清原因建议。氮气条开关持久化，快换壁纸卡片显示状态可切换并与工坊同步，识别后自动同步。快换壁纸补详细日志、日志保留400行。署名充田科技 · 飞库工作室 · 邇abc。",
-  "sha256": "becc409818134039b4fe50c7b1053a69a945da1d70c4f99a50330f83d578214f",
+  "version_code": 341,
+  "version_name": "34.1",
+  "notes": "v34.1 小更新：修 DIS 校验误报——认 TEA 对齐尾部零填充，带填充 DIS 包不再误报 RED；追加灯效模块给 YELLOW 提醒。",
+  "sha256": "e8a97e132de304144cdbd30178b6faeea35a0d07f02cb6fb4ae3135346a67d5f",
   "size": 1660644,
   "parts": [
     {
-      "name": "tft-tester-v34.apk.part01.b64",
+      "name": "tft-tester-v34.1.apk.part01.b64",
       "size": 1048576,
-      "sha256": "122b5d8679f71501e4f965cc45ff7cb2359d192c8a89152ca20cebc94903cbd0"
+      "sha256": "62cf75ed319811392707e530f4903d471ab785bd755b01d129fecadbcb63978f"
     },
     {
-      "name": "tft-tester-v34.apk.part02.b64",
+      "name": "tft-tester-v34.1.apk.part02.b64",
       "size": 612068,
-      "sha256": "cff7de3676c45444fbc7ace11a232ad3b025254e442aac169a0e11d2b37e6b33"
+      "sha256": "4504363bcbf4605f56846c553ed6f385399e6c22f7898752ccbe7f57cd9db778"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.1.apk.b64",
   "patch": {
-    "from_version": 33.9,
-    "name": "tft-tester-v33.9-to-v34.patch.b64",
+    "from_version": 34,
+    "name": "tft-tester-v34-to-v34.1.patch.b64",
     "size": 191654,
-    "sha256": "c612f369c303dbf2c0ab9ee5b49499823e9d4c21a4d5d21726bcb72ea0a46076"
+    "sha256": "00b4402a8b54637ba4bf35958c0e1dadaf2b828246b987622dfd3fee635a3fa4"
   }
 }

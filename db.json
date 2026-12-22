@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "db_version": 16,
-  "updated_at": "2026-12-21",
+  "db_version": 17,
+  "updated_at": "2026-12-22",
   "verified_append_limit": 13312,
   "verified_append_note": "power_menu v18.1 (+13312B) confirmed flashed on same model FZ Mix 2025, user confirmed 2026-12-16",
   "gif": {
@@ -42,7 +42,7 @@
         "车辆数据页电压电流--",
         "底部提示缺字",
         "切歌唱片GIF变蓝",
-        "以上6bug已诊断,v18为修复候选未刷"
+        "以上6bug已诊断,v19为修复候选未刷(取代v18)"
       ]
     }
   },
@@ -50,8 +50,8 @@
     "50aba2782c81cee0c6407dba98404f42b02e5cfa1660c2db40cf4ad8157c522b": [
       "电压电流面板准确性与F2z 2401 DIS字段适配未验证"
     ],
-    "36e048ef3c682ee4504a78b62c92ca2415185484267d8dce052cfe2d57026232": [
-      "stock-icon glass v18候选:6bug修复+神威GIF+字库133字+p1壁纸,多AI复审可刷,实车未验证"
+    "ded859fe0a3397f92071c5b9c6ae178ed0b0b52c54648d21ed739532b9c7f401": [
+      "stock-icon glass v19候选:6bug修复+神威GIF+字库133字+p1壁纸+座桶图标整图换回原厂,取代v18,实车未验证,单独一趟带v15/玻璃回滚"
     ]
   },
   "history": [
@@ -213,12 +213,18 @@
     },
     {
       "case": "stock-icon v18",
-      "result": "修复候选待验证,单独一趟带回滚",
+      "result": "修复候选,已被v19取代未刷",
       "step": 0,
       "date": "2026-12-21"
+    },
+    {
+      "case": "stock-icon v19",
+      "result": "待刷候选(座桶图标换回原厂),单独一趟带v15/玻璃回滚",
+      "step": 0,
+      "date": "2026-12-22"
     }
   ],
-  "checksum": "dab6daf487031f826c9302d7ace316ff33498d8ed1a16c0af442aeb78076d6e1",
+  "checksum": "48dcc0d549f62f1e32a4f3b56edab3312f5640ed0ec6d666ec9f9500e46da658",
   "card_keys": {
     "hashes": [
       "057118023529fdd3a5e8255b348baf3cb40c28bc32c1e6b2a6b4ec7a4c4dee87",
