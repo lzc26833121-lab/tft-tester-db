@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "db_version": 17,
+  "db_version": 18,
   "updated_at": "2026-12-22",
   "verified_append_limit": 13312,
   "verified_append_note": "power_menu v18.1 (+13312B) confirmed flashed on same model FZ Mix 2025, user confirmed 2026-12-16",
@@ -224,7 +224,7 @@
       "date": "2026-12-22"
     }
   ],
-  "checksum": "48dcc0d549f62f1e32a4f3b56edab3312f5640ed0ec6d666ec9f9500e46da658",
+  "checksum": "b2e38a2aa3723760b096e38339e8348e18b4f5a61b72a4945016c45d9a40683e",
   "card_keys": {
     "hashes": [
       "057118023529fdd3a5e8255b348baf3cb40c28bc32c1e6b2a6b4ec7a4c4dee87",
@@ -289,5 +289,38 @@
     ],
     "one_time": true,
     "note": "v5起卡密一次性:激活联网查redeemed,核销码登记后锁定设备;v5前已激活设备保留"
+  },
+  "model_firmware_compat": {
+    "note": "车型-固件匹配规则（APP v34.3 起标注可刷/不可刷/未知，不可刷二次提醒不硬拦）",
+    "sn_prefix_models": {
+      "2TDA": "FZ Mix 2025",
+      "0WDA/0WDD": "Mz MIX 2024",
+      "4LDA/4LDB": "MZ3 30",
+      "2PDE/2PDD": "Mz110",
+      "1RDA/1RDF": "Mmax2 110P",
+      "36DC": "FZ330",
+      "0MDA": "Cz90",
+      "N9D*": "F90M 系",
+      "0PD*": "NzMIX",
+      "06D*": "VZ MIX 系"
+    },
+    "tft_v341_shared_board_models": [
+      "FZ Mix 2025",
+      "Mz MIX 2024",
+      "F2z110 MAX"
+    ],
+    "dis_2401_models": [
+      "FZ Mix 2025",
+      "F2z110 MAX"
+    ],
+    "dis_v601_models": [
+      "Mz MIX 2024"
+    ],
+    "rules": [
+      "TFT v341 共用屏包：共用屏车型可刷，其他已知车型不可刷",
+      "DIS 2401 包（magic RAW D3X2FCT）：2401 车型可刷，Mz MIX 2024(v601)等不可刷",
+      "DIS v601 包（magic RAW MZMIXVC1）：仅 Mz MIX 2024 可刷，2401 车型不可刷",
+      "车型未识别或固件目标未确证：未知"
+    ]
   }
 }

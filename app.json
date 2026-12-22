@@ -1,26 +1,26 @@
 {
-  "version_code": 342,
-  "version_name": "34.2",
-  "notes": "v34.2 小更新：蓝牙扫描车型识别扩表——按广播名序列号前四位标注车型，新增 F90M 系（N9D*）、NzMIX（0PD*）、VZ MIX 系（06D*），未知前缀显示未知车型+前缀；仅标注，不自动切换固件方案，自动连接仍按完整序列号匹配。",
-  "sha256": "cc9125674c83115bc86a8113e690b4fa6482bc37047e98cfb13870fc0698b3f6",
+  "version_code": 343,
+  "version_name": "34.3",
+  "notes": "v34.3 小更新：临时连接模式（预存车辆扫不到/自动连接失败自动切换并弹窗，临时连接不覆盖预存序列号）+ 车型固件匹配（校验结果与固件库标注可刷/不可刷/未知及原因，不可刷二次提醒不硬拦）。",
+  "sha256": "22e488f533fd579504b224d8c135f0d9cba79b53811ae57ce02b5f95ce912b03",
   "size": 1660644,
   "parts": [
     {
-      "name": "tft-tester-v34.2.apk.part01.b64",
+      "name": "tft-tester-v34.3.apk.part01.b64",
       "size": 1048576,
-      "sha256": "e081e1ccdf439fe8d86b113ccfe5f3292427a77b3a206ee52f43c19a4f796962"
+      "sha256": "feba6bb1029bf8e5324b76f58c26f525939f932d6aee13db3a32cfdd03c2fb75"
     },
     {
-      "name": "tft-tester-v34.2.apk.part02.b64",
+      "name": "tft-tester-v34.3.apk.part02.b64",
       "size": 612068,
-      "sha256": "107b4f0b5d4ea33a6cacd03c718afd748dd579e29f2cd10e320d3a3dd55967ec"
+      "sha256": "049bf76bae018b9b4a99d07f699868aa228f24184319a84ab54cee5be8043df1"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.2.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.3.apk.b64",
   "patch": {
-    "from_version": 34.1,
-    "name": "tft-tester-v34.1-to-v34.2.patch.b64",
+    "from_version": 34.2,
+    "name": "tft-tester-v34.2-to-v34.3.patch.b64",
     "size": 191654,
-    "sha256": "dbf333ebcf395ee75d49a2149d5c31c8971431722043d7d3039037ff50601c82"
+    "sha256": "682c75037b70f3453c270b2b43ffddc10c81f316c41f1c20c25b9215172d2fa1"
   }
 }
