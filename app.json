@@ -1,26 +1,26 @@
 {
-  "version_code": 348,
-  "version_name": "34.8",
-  "notes": "v34.8 小更新：删掉使用预存密钥连接，连接统一走临时配对。",
-  "sha256": "43929eb0d1a48bcf64dbd08d0408a9423f0b474f5aae484822bc9e7222423507",
+  "version_code": 349,
+  "version_name": "34.9",
+  "notes": "v34.9 小更新：恢复预存密钥连接（失败自动回退临时配对），修复关于页版本号与更新弹窗死循环。",
+  "sha256": "8184ee008124bea4ea76b80fad872d3aa9a5bfc7248f409c5b6d79a622e25d5a",
   "size": 1668836,
   "parts": [
     {
-      "name": "tft-tester-v34.8.apk.part01.b64",
+      "name": "tft-tester-v34.9.apk.part01.b64",
       "size": 1048576,
-      "sha256": "3d511e4499f7ebfa3894c30f8bce39d5807467a4dd9b955eaad830d41fec9993"
+      "sha256": "279f821e68854de74da9d06aec304542937a3286b181f5075ad794f63044f21f"
     },
     {
-      "name": "tft-tester-v34.8.apk.part02.b64",
+      "name": "tft-tester-v34.9.apk.part02.b64",
       "size": 620260,
-      "sha256": "8dab523c9660f08a12410ac32d3b962356b1dadd1e006ab9f64e6980463cab24"
+      "sha256": "eb8b89b3de8fb2a4f1afbefdda3b783f414e4a6a42422283f8fc4385842fa745"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.8.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.9.apk.b64",
   "patch": {
-    "from_version": 34.7,
-    "name": "tft-tester-v34.7-to-v34.8.patch.b64",
+    "from_version": 34.8,
+    "name": "tft-tester-v34.8-to-v34.9.patch.b64",
     "size": 199846,
-    "sha256": "0610248b30e6fcf2a78a19a5fe0b5e06325564253d1aa7291a24053d2245ab6a"
+    "sha256": "10114ed09402df1426a47248a8ecff78169a43fa523db7aff1cceb62a79fc1e3"
   }
 }
