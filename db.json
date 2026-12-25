@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "db_version": 18,
-  "updated_at": "2026-12-22",
+  "db_version": 19,
+  "updated_at": "2026-12-25",
   "verified_append_limit": 13312,
   "verified_append_note": "power_menu v18.1 (+13312B) confirmed flashed on same model FZ Mix 2025, user confirmed 2026-12-16",
   "gif": {
@@ -35,10 +35,10 @@
     },
     "8da4e203e6bf0d1706f941b83af36b84628dce7a449ed72f660eba0ffb370247": {
       "name": "stock-icon glass v15",
-      "note": "FZ Mix 2025实车刷入成功2026-12-21 21:53,双击菜单/主页/状态栏/音乐页工作,充田九号工具首次应用内自制包刷入成功",
+      "note": "FZ Mix 2025实车刷入成功2026-12-21 21:53,双击菜单\/主页\/状态栏\/音乐页工作,充田九号工具首次应用内自制包刷入成功",
       "functional_risks": [
         "RIDE点选跳音乐页(音乐播放时)",
-        "RIDE TIME/MAX/AV/KM无数据",
+        "RIDE TIME\/MAX\/AV\/KM无数据",
         "车辆数据页电压电流--",
         "底部提示缺字",
         "切歌唱片GIF变蓝",
@@ -51,7 +51,7 @@
       "电压电流面板准确性与F2z 2401 DIS字段适配未验证"
     ],
     "ded859fe0a3397f92071c5b9c6ae178ed0b0b52c54648d21ed739532b9c7f401": [
-      "stock-icon glass v19候选:6bug修复+神威GIF+字库133字+p1壁纸+座桶图标整图换回原厂,取代v18,实车未验证,单独一趟带v15/玻璃回滚"
+      "stock-icon glass v19候选:6bug修复+神威GIF+字库133字+p1壁纸+座桶图标整图换回原厂,取代v18,实车未验证,单独一趟带v15\/玻璃回滚"
     ]
   },
   "history": [
@@ -153,7 +153,7 @@
     },
     {
       "case": "F2z 110 Max DIS(2401)刷FZ Mix 2025",
-      "result": "刷入成功100%，显示56km/h，解除25显示上限",
+      "result": "刷入成功100%，显示56km\/h，解除25显示上限",
       "step": 0,
       "date": "2026-12-08"
     },
@@ -219,12 +219,12 @@
     },
     {
       "case": "stock-icon v19",
-      "result": "待刷候选(座桶图标换回原厂),单独一趟带v15/玻璃回滚",
+      "result": "待刷候选(座桶图标换回原厂),单独一趟带v15\/玻璃回滚",
       "step": 0,
       "date": "2026-12-22"
     }
   ],
-  "checksum": "b2e38a2aa3723760b096e38339e8348e18b4f5a61b72a4945016c45d9a40683e",
+  "checksum": "f36f594e861d86ac144b0a53b0611ae5d52095969475df3a185b64d9722a58a0",
   "card_keys": {
     "hashes": [
       "057118023529fdd3a5e8255b348baf3cb40c28bc32c1e6b2a6b4ec7a4c4dee87",
@@ -271,6 +271,10 @@
     "revoked": [],
     "redeemed": [
       {
+        "h": "2a84a7ba7bcee47bb44a71743c9ee7aae94ea427ec8a9678ff9d17fde3b3e0fd",
+        "d": ""
+      },
+      {
         "h": "305048825792cb76025f092d7c208f3804836e412c6ba6181c9eb879420cfdb4",
         "d": ""
       },
@@ -291,13 +295,13 @@
     "note": "v5起卡密一次性:激活联网查redeemed,核销码登记后锁定设备;v5前已激活设备保留"
   },
   "model_firmware_compat": {
-    "note": "车型-固件匹配规则（APP v34.3 起标注可刷/不可刷/未知，不可刷二次提醒不硬拦）",
+    "note": "车型-固件匹配规则（APP v34.3 起标注可刷\/不可刷\/未知，不可刷二次提醒不硬拦）",
     "sn_prefix_models": {
       "2TDA": "FZ Mix 2025",
-      "0WDA/0WDD": "Mz MIX 2024",
-      "4LDA/4LDB": "MZ3 30",
-      "2PDE/2PDD": "Mz110",
-      "1RDA/1RDF": "Mmax2 110P",
+      "0WDA\/0WDD": "Mz MIX 2024",
+      "4LDA\/4LDB": "MZ3 30",
+      "2PDE\/2PDD": "Mz110",
+      "1RDA\/1RDF": "Mmax2 110P",
       "36DC": "FZ330",
       "0MDA": "Cz90",
       "N9D*": "F90M 系",
