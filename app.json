@@ -1,26 +1,26 @@
 {
-  "version_code": 347,
-  "version_name": "34.7",
-  "notes": "v34.7 小更新：蓝牙设备页原样套回 v34 代码，弹窗窗口深色圆角背景恢复，底部关闭栏不再是系统灰栏；关闭按钮、容器、雷达列表与 v34 一致，车型识别/临时模式/手动刷新保留。",
-  "sha256": "26e2388e46aef268f3fe94cc3e91522fdaf2c43deadfee96a261764465b20106",
+  "version_code": 348,
+  "version_name": "34.8",
+  "notes": "v34.8 小更新：删掉使用预存密钥连接，连接统一走临时配对。",
+  "sha256": "43929eb0d1a48bcf64dbd08d0408a9423f0b474f5aae484822bc9e7222423507",
   "size": 1668836,
   "parts": [
     {
-      "name": "tft-tester-v34.7.apk.part01.b64",
+      "name": "tft-tester-v34.8.apk.part01.b64",
       "size": 1048576,
-      "sha256": "366120432c547dc801545ec8aa728e4be4f69d93db00f89cab0eeded96f7761b"
+      "sha256": "3d511e4499f7ebfa3894c30f8bce39d5807467a4dd9b955eaad830d41fec9993"
     },
     {
-      "name": "tft-tester-v34.7.apk.part02.b64",
+      "name": "tft-tester-v34.8.apk.part02.b64",
       "size": 620260,
-      "sha256": "855ae6a33a218acee2fe237faad638dc65ff7b5581e21c2066e03f5747c69581"
+      "sha256": "8dab523c9660f08a12410ac32d3b962356b1dadd1e006ab9f64e6980463cab24"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.7.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.8.apk.b64",
   "patch": {
-    "from_version": 34.6,
-    "name": "tft-tester-v34.6-to-v34.7.patch.b64",
+    "from_version": 34.7,
+    "name": "tft-tester-v34.7-to-v34.8.patch.b64",
     "size": 199846,
-    "sha256": "d7fb1262d4b49b6d191f736f7d3ecdd89aab302354ec9f91315f3c326d4ccd3c"
+    "sha256": "0610248b30e6fcf2a78a19a5fe0b5e06325564253d1aa7291a24053d2245ab6a"
   }
 }
