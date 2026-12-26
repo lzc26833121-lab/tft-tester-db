@@ -1,26 +1,26 @@
 {
-  "version_code": 349,
-  "version_name": "34.9",
-  "notes": "v34.9 小更新：恢复预存密钥连接（失败自动回退临时配对），修复关于页版本号与更新弹窗死循环。",
-  "sha256": "8184ee008124bea4ea76b80fad872d3aa9a5bfc7248f409c5b6d79a622e25d5a",
-  "size": 1668836,
+  "version_code": 351,
+  "version_name": "35.1",
+  "notes": "v35.1：修复预存密钥全零根因（配对一次后免按键复用，旧全零密钥自动回退重新配对）；新增红绿灯注入测试入口。",
+  "sha256": "87a632186e6051bcb7b494d3c447c0a8a6aaf62d33bf10624b17e6432c8d53b2",
+  "size": 1672932,
   "parts": [
     {
-      "name": "tft-tester-v34.9.apk.part01.b64",
+      "name": "tft-tester-v35.1.apk.part01.b64",
       "size": 1048576,
-      "sha256": "279f821e68854de74da9d06aec304542937a3286b181f5075ad794f63044f21f"
+      "sha256": "e2bdd21476a310b62f94f86225432ba39cf7ad31b51dfe68b1e5aa19919e75a9"
     },
     {
-      "name": "tft-tester-v34.9.apk.part02.b64",
-      "size": 620260,
-      "sha256": "eb8b89b3de8fb2a4f1afbefdda3b783f414e4a6a42422283f8fc4385842fa745"
+      "name": "tft-tester-v35.1.apk.part02.b64",
+      "size": 624356,
+      "sha256": "be9e08d2aff9fb7fe3bf7316a060f20599f7c77764797e6a5757159564ff2601"
     }
   ],
-  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v34.9.apk.b64",
+  "apk_url": "https://cdn.jsdelivr.net/gh/lzc26833121-lab/tft-tester-db@main/tft-tester-v35.1.apk.b64",
   "patch": {
-    "from_version": 34.8,
-    "name": "tft-tester-v34.8-to-v34.9.patch.b64",
-    "size": 199846,
-    "sha256": "10114ed09402df1426a47248a8ecff78169a43fa523db7aff1cceb62a79fc1e3"
+    "from_version": 34.9,
+    "name": "tft-tester-v34.9-to-v35.1.patch.b64",
+    "size": 203942,
+    "sha256": "048ef4b0936e6badf44e81fedaa68cda79d2228e8bc4339cc213cdffd7ad026b"
   }
 }
